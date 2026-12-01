@@ -1,6 +1,6 @@
 {
  "_note": "Written by scripts/update_companies.py from SEC EDGAR and ClinicalTrials.gov. Do not edit by hand.",
- "generated": "2026-11-28T14:14:56Z",
+ "generated": "2026-12-01T23:55:15Z",
  "companies": {
   "DNA": {
    "ticker": "DNA",
@@ -953,6 +953,21 @@
    ],
    "insider": [
     {
+     "id": "0001012975-26-001128:S",
+     "date": "2026-12-01",
+     "filed": "2026-12-01",
+     "owner": "Maverick Capital Ltd / Maverick Capital Management Llc …",
+     "role": "Director",
+     "code": "S",
+     "kind": "sell",
+     "shares": 136596,
+     "price": 7.1439,
+     "value": 975829,
+     "after": 0,
+     "planned": false,
+     "url": "https://www.sec.gov/Archives/edgar/data/2007825/000101297526001128/xslF345X06/form4.xml"
+    },
+    {
      "id": "0001012975-26-001118:S",
      "date": "2026-11-25",
      "filed": "2026-11-25",
@@ -1476,21 +1491,6 @@
      "after": 33120,
      "planned": false,
      "url": "https://www.sec.gov/Archives/edgar/data/2007825/000111626826000006/xslF345X05/form4-02182026_010257.xml"
-    },
-    {
-     "id": "0001193125-26-054778:C",
-     "date": "2026-02-12",
-     "filed": "2026-02-17",
-     "owner": "Klein Michael Stuart / Churchill Sponsor X LLC …",
-     "role": "See Remarks",
-     "code": "C",
-     "kind": "other",
-     "shares": 10650000,
-     "price": null,
-     "value": null,
-     "after": 10650000,
-     "planned": false,
-     "url": "https://www.sec.gov/Archives/edgar/data/2007825/000119312526054778/xslF345X05/ownership.xml"
     }
    ],
    "trials": [],
@@ -2451,6 +2451,18 @@
    "sector": "quantum",
    "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001838359&type=&dateb=&owner=include&count=40",
    "filings": [
+    {
+     "id": "0001104659-26-132638",
+     "form": "8-K",
+     "date": "2026-11-30",
+     "period": "2026-11-30",
+     "items": [
+      "7.01",
+      "8.01",
+      "9.01"
+     ],
+     "url": "https://www.sec.gov/Archives/edgar/data/1838359/000110465926132638/tm2630817d1_8k.htm"
+    },
     {
      "id": "0001104659-26-125161",
      "form": "10-Q",
@@ -4975,6 +4987,17 @@
    "sector": "cell",
    "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001770121&type=&dateb=&owner=include&count=40",
    "filings": [
+    {
+     "id": "0001193125-26-482976",
+     "form": "8-K",
+     "date": "2026-12-01",
+     "period": "2026-12-01",
+     "items": [
+      "7.01",
+      "9.01"
+     ],
+     "url": "https://www.sec.gov/Archives/edgar/data/1770121/000119312526482976/sana-20261201.htm"
+    },
     {
      "id": "0001193125-26-449836",
      "form": "10-Q",
@@ -13485,6 +13508,16 @@
    "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001844452&type=&dateb=&owner=include&count=40",
    "filings": [
     {
+     "id": "0001193125-26-482127",
+     "form": "8-K",
+     "date": "2026-11-30",
+     "period": "2026-11-23",
+     "items": [
+      "8.01"
+     ],
+     "url": "https://www.sec.gov/Archives/edgar/data/1844452/000119312526482127/d43477d8k.htm"
+    },
+    {
      "id": "0001628280-26-073512",
      "form": "10-Q",
      "date": "2026-11-13",
@@ -17853,6 +17886,156 @@
    ],
    "insider": [
     {
+     "id": "0002164059-26-000004:S",
+     "date": "2026-11-30",
+     "filed": "2026-12-01",
+     "owner": "Petit de Mange Edward",
+     "role": "VP of Recycling",
+     "code": "S",
+     "kind": "sell",
+     "shares": 305,
+     "price": 21.0138,
+     "value": 6409,
+     "after": 62258,
+     "planned": false,
+     "url": "https://www.sec.gov/Archives/edgar/data/1849056/000216405926000004/xslF345X06/wk-form4_1796160667.xml"
+    },
+    {
+     "id": "0002163354-26-000006:S",
+     "date": "2026-11-30",
+     "filed": "2026-12-01",
+     "owner": "Webster Ryan",
+     "role": "VP of Fuel Fabrication",
+     "code": "S",
+     "kind": "sell",
+     "shares": 146,
+     "price": 21.0138,
+     "value": 3068,
+     "after": 221,
+     "planned": false,
+     "url": "https://www.sec.gov/Archives/edgar/data/1849056/000216335426000006/xslF345X06/wk-form4_1796160499.xml"
+    },
+    {
+     "id": "0002147680-26-000022:S",
+     "date": "2026-11-30",
+     "filed": "2026-12-01",
+     "owner": "Renner Alexandra",
+     "role": "Chief Product Officer",
+     "code": "S",
+     "kind": "sell",
+     "shares": 2172,
+     "price": 21.0138,
+     "value": 45642,
+     "after": 598450,
+     "planned": false,
+     "url": "https://www.sec.gov/Archives/edgar/data/1849056/000214768026000022/xslF345X06/wk-form4_1796160461.xml"
+    },
+    {
+     "id": "0002146828-26-000016:S",
+     "date": "2026-11-30",
+     "filed": "2026-12-01",
+     "owner": "Hanson John",
+     "role": "Chief of Staff",
+     "code": "S",
+     "kind": "sell",
+     "shares": 362,
+     "price": 21.0138,
+     "value": 7607,
+     "after": 362041,
+     "planned": false,
+     "url": "https://www.sec.gov/Archives/edgar/data/1849056/000214682826000016/xslF345X06/wk-form4_1796160612.xml"
+    },
+    {
+     "id": "0002080717-26-000017:S",
+     "date": "2026-11-30",
+     "filed": "2026-12-01",
+     "owner": "Goodwin William Carroll Murphy",
+     "role": "Chief Strategy Officer",
+     "code": "S",
+     "kind": "sell",
+     "shares": 387,
+     "price": 21.0138,
+     "value": 8132,
+     "after": 56454,
+     "planned": false,
+     "url": "https://www.sec.gov/Archives/edgar/data/1849056/000208071726000017/xslF345X06/wk-form4_1796160550.xml"
+    },
+    {
+     "id": "0002164059-26-000004:M",
+     "date": "2026-11-29",
+     "filed": "2026-12-01",
+     "owner": "Petit de Mange Edward",
+     "role": "VP of Recycling",
+     "code": "M",
+     "kind": "other",
+     "shares": 578,
+     "price": null,
+     "value": null,
+     "after": 62563,
+     "planned": false,
+     "url": "https://www.sec.gov/Archives/edgar/data/1849056/000216405926000004/xslF345X06/wk-form4_1796160667.xml"
+    },
+    {
+     "id": "0002163354-26-000006:M",
+     "date": "2026-11-29",
+     "filed": "2026-12-01",
+     "owner": "Webster Ryan",
+     "role": "VP of Fuel Fabrication",
+     "code": "M",
+     "kind": "other",
+     "shares": 367,
+     "price": null,
+     "value": null,
+     "after": 367,
+     "planned": false,
+     "url": "https://www.sec.gov/Archives/edgar/data/1849056/000216335426000006/xslF345X06/wk-form4_1796160499.xml"
+    },
+    {
+     "id": "0002147680-26-000022:M",
+     "date": "2026-11-29",
+     "filed": "2026-12-01",
+     "owner": "Renner Alexandra",
+     "role": "Chief Product Officer",
+     "code": "M",
+     "kind": "other",
+     "shares": 5000,
+     "price": null,
+     "value": null,
+     "after": 600622,
+     "planned": false,
+     "url": "https://www.sec.gov/Archives/edgar/data/1849056/000214768026000022/xslF345X06/wk-form4_1796160461.xml"
+    },
+    {
+     "id": "0002146828-26-000016:M",
+     "date": "2026-11-29",
+     "filed": "2026-12-01",
+     "owner": "Hanson John",
+     "role": "Chief of Staff",
+     "code": "M",
+     "kind": "other",
+     "shares": 688,
+     "price": null,
+     "value": null,
+     "after": 362403,
+     "planned": false,
+     "url": "https://www.sec.gov/Archives/edgar/data/1849056/000214682826000016/xslF345X06/wk-form4_1796160612.xml"
+    },
+    {
+     "id": "0002080717-26-000017:M",
+     "date": "2026-11-29",
+     "filed": "2026-12-01",
+     "owner": "Goodwin William Carroll Murphy",
+     "role": "Chief Strategy Officer",
+     "code": "M",
+     "kind": "other",
+     "shares": 734,
+     "price": null,
+     "value": null,
+     "after": 56841,
+     "planned": false,
+     "url": "https://www.sec.gov/Archives/edgar/data/1849056/000208071726000017/xslF345X06/wk-form4_1796160550.xml"
+    },
+    {
      "id": "0002146790-26-000033:S",
      "date": "2026-11-19",
      "filed": "2026-11-23",
@@ -18601,111 +18784,6 @@
      "after": 8524,
      "planned": true,
      "url": "https://www.sec.gov/Archives/edgar/data/1849056/000214679026000010/xslF345X06/wk-form4_1788985699.xml"
-    },
-    {
-     "id": "0002146790-26-000008:M",
-     "date": "2026-09-08",
-     "filed": "2026-09-08",
-     "owner": "Narayanadas Vivek",
-     "role": "General Counsel & Secretary",
-     "code": "M",
-     "kind": "other",
-     "shares": 1701,
-     "price": null,
-     "value": null,
-     "after": 8762,
-     "planned": true,
-     "url": "https://www.sec.gov/Archives/edgar/data/1849056/000214679026000008/xslF345X06/wk-form4_1788899044.xml"
-    },
-    {
-     "id": "0002146790-26-000008:S",
-     "date": "2026-09-04",
-     "filed": "2026-09-08",
-     "owner": "Narayanadas Vivek",
-     "role": "General Counsel & Secretary",
-     "code": "S",
-     "kind": "sell",
-     "shares": 538,
-     "price": 39.88,
-     "value": 21455,
-     "after": 8075,
-     "planned": true,
-     "url": "https://www.sec.gov/Archives/edgar/data/1849056/000214679026000008/xslF345X06/wk-form4_1788899044.xml"
-    },
-    {
-     "id": "0001855623-26-000019:M",
-     "date": "2026-09-02",
-     "filed": "2026-09-03",
-     "owner": "Bealmear Richard Craig",
-     "role": "Chief Financial Officer",
-     "code": "M",
-     "kind": "other",
-     "shares": 22096,
-     "price": 3.18,
-     "value": 70265,
-     "after": 461642,
-     "planned": true,
-     "url": "https://www.sec.gov/Archives/edgar/data/1849056/000185562326000019/xslF345X06/wk-form4_1788467088.xml"
-    },
-    {
-     "id": "0002147680-26-000006:S",
-     "date": "2026-09-01",
-     "filed": "2026-09-03",
-     "owner": "Renner Alexandra",
-     "role": "Chief Product Officer",
-     "code": "S",
-     "kind": "sell",
-     "shares": 1930,
-     "price": 38.4,
-     "value": 74112,
-     "after": 475022,
-     "planned": false,
-     "url": "https://www.sec.gov/Archives/edgar/data/1849056/000214768026000006/xslF345X06/wk-form4_1788467003.xml"
-    },
-    {
-     "id": "0002021786-26-000019:S",
-     "date": "2026-09-01",
-     "filed": "2026-09-02",
-     "owner": "Cochran Caroline",
-     "role": "Co-Founder, COO",
-     "code": "S",
-     "kind": "sell",
-     "shares": 120000,
-     "price": 38.5938,
-     "value": 4631254,
-     "after": 496483,
-     "planned": false,
-     "url": "https://www.sec.gov/Archives/edgar/data/1849056/000202178626000019/xslF345X06/wk-form4_1788381083.xml"
-    },
-    {
-     "id": "0002021433-26-000019:S",
-     "date": "2026-09-01",
-     "filed": "2026-09-02",
-     "owner": "DeWitte Jacob",
-     "role": "Co-Founder, CEO",
-     "code": "S",
-     "kind": "sell",
-     "shares": 120000,
-     "price": 38.5938,
-     "value": 4631254,
-     "after": 529479,
-     "planned": false,
-     "url": "https://www.sec.gov/Archives/edgar/data/1849056/000202143326000019/xslF345X06/wk-form4_1788380984.xml"
-    },
-    {
-     "id": "0001855623-26-000019:S",
-     "date": "2026-09-01",
-     "filed": "2026-09-03",
-     "owner": "Bealmear Richard Craig",
-     "role": "Chief Financial Officer",
-     "code": "S",
-     "kind": "sell",
-     "shares": 16430,
-     "price": 38.76,
-     "value": 636827,
-     "after": 455976,
-     "planned": true,
-     "url": "https://www.sec.gov/Archives/edgar/data/1849056/000185562326000019/xslF345X06/wk-form4_1788467088.xml"
     }
    ],
    "trials": [],
@@ -19605,6 +19683,25 @@
    "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001923891&type=&dateb=&owner=include&count=40",
    "filings": [
     {
+     "id": "0001493152-26-054842",
+     "form": "8-K",
+     "date": "2026-12-01",
+     "period": "2026-12-01",
+     "items": [
+      "2.02",
+      "9.01"
+     ],
+     "url": "https://www.sec.gov/Archives/edgar/data/1923891/000149315226054842/form8-k.htm"
+    },
+    {
+     "id": "0001493152-26-054644",
+     "form": "10-K",
+     "date": "2026-11-30",
+     "period": "2026-09-30",
+     "items": [],
+     "url": "https://www.sec.gov/Archives/edgar/data/1923891/000149315226054644/form10-k.htm"
+    },
+    {
      "id": "0001493152-26-045534",
      "form": "8-K",
      "date": "2026-10-02",
@@ -20496,7 +20593,7 @@
     }
    ],
    "trials": [],
-   "next_earnings_estimate": null
+   "next_earnings_estimate": "2027-03-02"
   },
   "LEU": {
    "ticker": "LEU",
@@ -27878,7 +27975,7 @@
      "status": "RECRUITING",
      "phase": "Phase 1/Phase 2",
      "primary_completion": "2028-11",
-     "updated": "2026-10-01",
+     "updated": "2026-11-30",
      "url": "https://clinicaltrials.gov/study/NCT07748403"
     },
     {
@@ -29507,7 +29604,7 @@
      "status": "RECRUITING",
      "phase": "Phase 1",
      "primary_completion": "2028-02",
-     "updated": "2026-11-02",
+     "updated": "2026-11-30",
      "url": "https://clinicaltrials.gov/study/NCT07085104"
     },
     {
@@ -30805,6 +30902,20 @@
    "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001717115&type=&dateb=&owner=include&count=40",
    "filings": [
     {
+     "id": "0001193125-26-483808",
+     "form": "8-K",
+     "date": "2026-12-01",
+     "period": "2026-11-30",
+     "items": [
+      "2.01",
+      "2.03",
+      "3.03",
+      "7.01",
+      "9.01"
+     ],
+     "url": "https://www.sec.gov/Archives/edgar/data/1717115/000119312526483808/d165481d8k.htm"
+    },
+    {
      "id": "0001193125-26-478564",
      "form": "8-K",
      "date": "2026-11-25",
@@ -31763,6 +31874,51 @@
    ],
    "insider": [
     {
+     "id": "0001610717-26-000474:S",
+     "date": "2026-11-27",
+     "filed": "2026-12-01",
+     "owner": "Hindson Benjamin J.",
+     "role": "See Remarks",
+     "code": "S",
+     "kind": "sell",
+     "shares": 11712,
+     "price": 55.8417,
+     "value": 654018,
+     "after": 460893,
+     "planned": true,
+     "url": "https://www.sec.gov/Archives/edgar/data/1770787/000161071726000474/xslF345X06/form4.xml"
+    },
+    {
+     "id": "0001610717-26-000473:S",
+     "date": "2026-11-27",
+     "filed": "2026-12-01",
+     "owner": "Saxonov Serge",
+     "role": "Chief Executive Officer",
+     "code": "S",
+     "kind": "sell",
+     "shares": 10718,
+     "price": 55.8249,
+     "value": 598332,
+     "after": 977857,
+     "planned": true,
+     "url": "https://www.sec.gov/Archives/edgar/data/1770787/000161071726000473/xslF345X06/form4.xml"
+    },
+    {
+     "id": "0001610717-26-000473:M",
+     "date": "2026-11-27",
+     "filed": "2026-12-01",
+     "owner": "Saxonov Serge",
+     "role": "Chief Executive Officer",
+     "code": "M",
+     "kind": "other",
+     "shares": 32000,
+     "price": 1.2,
+     "value": 38400,
+     "after": 1009857,
+     "planned": true,
+     "url": "https://www.sec.gov/Archives/edgar/data/1770787/000161071726000473/xslF345X06/form4.xml"
+    },
+    {
      "id": "0001610717-26-000472:S",
      "date": "2026-11-23",
      "filed": "2026-11-25",
@@ -32346,36 +32502,6 @@
      "after": 1061924,
      "planned": false,
      "url": "https://www.sec.gov/Archives/edgar/data/1770787/000161071726000070/xslF345X05/form4.xml"
-    },
-    {
-     "id": "0001610717-26-000069:S",
-     "date": "2026-02-23",
-     "filed": "2026-02-25",
-     "owner": "Taich Adam",
-     "role": "Chief Financial Officer",
-     "code": "S",
-     "kind": "sell",
-     "shares": 8968,
-     "price": 18.5764,
-     "value": 166593,
-     "after": 288417,
-     "planned": false,
-     "url": "https://www.sec.gov/Archives/edgar/data/1770787/000161071726000069/xslF345X05/form4.xml"
-    },
-    {
-     "id": "0001610717-26-000068:S",
-     "date": "2026-02-23",
-     "filed": "2026-02-25",
-     "owner": "Hindson Benjamin J.",
-     "role": "See Remarks",
-     "code": "S",
-     "kind": "sell",
-     "shares": 7826,
-     "price": 18.5764,
-     "value": 145379,
-     "after": 424779,
-     "planned": false,
-     "url": "https://www.sec.gov/Archives/edgar/data/1770787/000161071726000068/xslF345X05/form4.xml"
     }
    ],
    "trials": [],
@@ -35582,6 +35708,17 @@
    "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001816431&type=&dateb=&owner=include&count=40",
    "filings": [
     {
+     "id": "0001816431-26-000083",
+     "form": "8-K",
+     "date": "2026-12-01",
+     "period": "2026-12-01",
+     "items": [
+      "7.01",
+      "9.01"
+     ],
+     "url": "https://www.sec.gov/Archives/edgar/data/1816431/000181643126000083/qsi-20261201.htm"
+    },
+    {
      "id": "0001816431-26-000080",
      "form": "8-K",
      "date": "2026-11-18",
@@ -36350,19 +36487,69 @@
       "9.01"
      ],
      "url": "https://www.sec.gov/Archives/edgar/data/1217234/000121723425000062/cdna-20251104.htm"
-    },
-    {
-     "id": "0001217234-25-000051",
-     "form": "8-K",
-     "date": "2025-10-24",
-     "period": "2025-10-22",
-     "items": [
-      "5.02"
-     ],
-     "url": "https://www.sec.gov/Archives/edgar/data/1217234/000121723425000051/cdna-20251022.htm"
     }
    ],
    "insider": [
+    {
+     "id": "0002036499-26-000008:S",
+     "date": "2026-11-30",
+     "filed": "2026-12-01",
+     "owner": "Meng Jessica",
+     "role": "Chief Commercial Officer",
+     "code": "S",
+     "kind": "sell",
+     "shares": 13984,
+     "price": 77.962,
+     "value": 1090221,
+     "after": 149996,
+     "planned": true,
+     "url": "https://www.sec.gov/Archives/edgar/data/1217234/000203649926000008/xslF345X06/form4-12012026_101244.xml"
+    },
+    {
+     "id": "0002036499-26-000008:M",
+     "date": "2026-11-30",
+     "filed": "2026-12-01",
+     "owner": "Meng Jessica",
+     "role": "Chief Commercial Officer",
+     "code": "M",
+     "kind": "other",
+     "shares": 5000,
+     "price": 29.43,
+     "value": 147150,
+     "after": 154996,
+     "planned": true,
+     "url": "https://www.sec.gov/Archives/edgar/data/1217234/000203649926000008/xslF345X06/form4-12012026_101244.xml"
+    },
+    {
+     "id": "0002019976-26-000017:S",
+     "date": "2026-11-30",
+     "filed": "2026-12-01",
+     "owner": "Novack Jeffrey Adam",
+     "role": "Secretary and General Counsel",
+     "code": "S",
+     "kind": "sell",
+     "shares": 5468,
+     "price": 78.6898,
+     "value": 430276,
+     "after": 95671,
+     "planned": true,
+     "url": "https://www.sec.gov/Archives/edgar/data/1217234/000201997626000017/xslF345X06/form4-12012026_101210.xml"
+    },
+    {
+     "id": "0002019976-26-000017:M",
+     "date": "2026-11-30",
+     "filed": "2026-12-01",
+     "owner": "Novack Jeffrey Adam",
+     "role": "Secretary and General Counsel",
+     "code": "M",
+     "kind": "other",
+     "shares": 4535,
+     "price": 31.486,
+     "value": 142789,
+     "after": 101139,
+     "planned": true,
+     "url": "https://www.sec.gov/Archives/edgar/data/1217234/000201997626000017/xslF345X06/form4-12012026_101210.xml"
+    },
     {
      "id": "0001621899-26-000002:S",
      "date": "2026-11-16",
@@ -37022,36 +37209,6 @@
      "after": 649642,
      "planned": true,
      "url": "https://www.sec.gov/Archives/edgar/data/1217234/000178112726000008/xslF345X06/form4-06152026_090627.xml"
-    },
-    {
-     "id": "0002019976-26-000006:F",
-     "date": "2026-06-06",
-     "filed": "2026-06-09",
-     "owner": "Novack Jeffrey Adam",
-     "role": "Secretary and General Counsel",
-     "code": "F",
-     "kind": "other",
-     "shares": 1292,
-     "price": 21.95,
-     "value": 28359,
-     "after": 112632,
-     "planned": false,
-     "url": "https://www.sec.gov/Archives/edgar/data/1217234/000201997626000006/xslF345X06/form4-06092026_040601.xml"
-    },
-    {
-     "id": "0001781127-26-000007:S",
-     "date": "2026-06-04",
-     "filed": "2026-06-08",
-     "owner": "Hanna John Walter JR",
-     "role": "President and CEO",
-     "code": "S",
-     "kind": "sell",
-     "shares": 4835,
-     "price": 24.001,
-     "value": 116045,
-     "after": 671640,
-     "planned": true,
-     "url": "https://www.sec.gov/Archives/edgar/data/1217234/000178112726000007/xslF345X06/form4-06082026_040601.xml"
     }
    ],
    "trials": [],
@@ -41848,6 +42005,21 @@
    ],
    "insider": [
     {
+     "id": "0001040470-26-000329:F",
+     "date": "2026-12-01",
+     "filed": "2026-12-01",
+     "owner": "Siu Chris",
+     "role": "CFO",
+     "code": "F",
+     "kind": "other",
+     "shares": 496,
+     "price": 54.02,
+     "value": 26794,
+     "after": 74487,
+     "planned": false,
+     "url": "https://www.sec.gov/Archives/edgar/data/1040470/000104047026000329/xslF345X06/primary_01.xml"
+    },
+    {
      "id": "0001040470-26-000327:G",
      "date": "2026-11-18",
      "filed": "2026-11-19",
@@ -42551,36 +42723,6 @@
      "after": 387962,
      "planned": false,
      "url": "https://www.sec.gov/Archives/edgar/data/1040470/000104047026000249/xslF345X06/primary_01.xml"
-    },
-    {
-     "id": "0001040470-26-000247:S",
-     "date": "2026-08-12",
-     "filed": "2026-08-13",
-     "owner": "Scott Geoffrey Gates",
-     "role": "Director",
-     "code": "S",
-     "kind": "sell",
-     "shares": 20000,
-     "price": 131.506,
-     "value": 2630120,
-     "after": 10000,
-     "planned": false,
-     "url": "https://www.sec.gov/Archives/edgar/data/1040470/000104047026000247/xslF345X06/primary_01.xml"
-    },
-    {
-     "id": "0001040470-26-000247:G",
-     "date": "2026-08-12",
-     "filed": "2026-08-13",
-     "owner": "Scott Geoffrey Gates",
-     "role": "Director",
-     "code": "G",
-     "kind": "other",
-     "shares": 6731,
-     "price": null,
-     "value": null,
-     "after": 23955,
-     "planned": false,
-     "url": "https://www.sec.gov/Archives/edgar/data/1040470/000104047026000247/xslF345X06/primary_01.xml"
     }
    ],
    "trials": [],
@@ -47411,14 +47553,6 @@
       "1.01"
      ],
      "url": "https://www.sec.gov/Archives/edgar/data/1811414/000119312525311360/qs-20251203.htm"
-    },
-    {
-     "id": "0001193125-25-249971",
-     "form": "10-Q",
-     "date": "2025-10-24",
-     "period": "2025-09-30",
-     "items": [],
-     "url": "https://www.sec.gov/Archives/edgar/data/1811414/000119312525249971/qs-20250930.htm"
     }
    ],
    "insider": [
@@ -52500,6 +52634,21 @@
    ],
    "insider": [
     {
+     "id": "0001104659-26-133110:P",
+     "date": "2026-11-30",
+     "filed": "2026-12-01",
+     "owner": "Crespo Jose Luis",
+     "role": "CEO & President",
+     "code": "P",
+     "kind": "buy",
+     "shares": 100000,
+     "price": 1.085,
+     "value": 108500,
+     "after": 407332,
+     "planned": false,
+     "url": "https://www.sec.gov/Archives/edgar/data/1093691/000110465926133110/xslF345X06/tm2630989-1_4seq1.xml"
+    },
+    {
      "id": "0001104659-26-132479:S",
      "date": "2026-11-24",
      "filed": "2026-11-27",
@@ -52978,21 +53127,6 @@
      "after": 461967,
      "planned": false,
      "url": "https://www.sec.gov/Archives/edgar/data/1093691/000110465926001515/xslF345X05/tm261957-6_4seq1.xml"
-    },
-    {
-     "id": "0001104659-26-001513:A",
-     "date": "2026-01-02",
-     "filed": "2026-01-06",
-     "owner": "Joggerst Patrick",
-     "role": "Director",
-     "code": "A",
-     "kind": "other",
-     "shares": 10152,
-     "price": 1.97,
-     "value": 19999,
-     "after": 196937,
-     "planned": false,
-     "url": "https://www.sec.gov/Archives/edgar/data/1093691/000110465926001513/xslF345X05/tm261957-5_4seq1.xml"
     }
    ],
    "trials": [],
@@ -54944,6 +55078,51 @@
    ],
    "insider": [
     {
+     "id": "0001628280-26-076532:P",
+     "date": "2026-11-30",
+     "filed": "2026-12-01",
+     "owner": "Miller Douglas S",
+     "role": "Director",
+     "code": "P",
+     "kind": "buy",
+     "shares": 20000,
+     "price": 13.79,
+     "value": 275800,
+     "after": 219309,
+     "planned": false,
+     "url": "https://www.sec.gov/Archives/edgar/data/1144879/000162828026076532/xslF345X06/wk-form4_1796163144.xml"
+    },
+    {
+     "id": "0001900445-26-000008:P",
+     "date": "2026-11-27",
+     "filed": "2026-11-30",
+     "owner": "Zhang Jason Gechen",
+     "role": "President",
+     "code": "P",
+     "kind": "buy",
+     "shares": 75000,
+     "price": 12.91,
+     "value": 968250,
+     "after": 2914227,
+     "planned": false,
+     "url": "https://www.sec.gov/Archives/edgar/data/1144879/000190044526000008/xslF345X06/wk-form4_1796077595.xml"
+    },
+    {
+     "id": "0001166816-26-000011:S",
+     "date": "2026-11-27",
+     "filed": "2026-11-30",
+     "owner": "Nottenburg Richard N",
+     "role": "Director",
+     "code": "S",
+     "kind": "sell",
+     "shares": 93750,
+     "price": 12.51,
+     "value": 1172812,
+     "after": 22828,
+     "planned": false,
+     "url": "https://www.sec.gov/Archives/edgar/data/1144879/000116681626000011/xslF345X06/wk-form4_1796078363.xml"
+    },
+    {
      "id": "0001899880-26-000002:A",
      "date": "2026-11-04",
      "filed": "2026-11-06",
@@ -55692,36 +55871,6 @@
      "after": 210859,
      "planned": false,
      "url": "https://www.sec.gov/Archives/edgar/data/1144879/000114487925000113/xslF345X05/wk-form4_1764710413.xml"
-    },
-    {
-     "id": "0001144879-25-000111:F",
-     "date": "2025-11-25",
-     "filed": "2025-11-28",
-     "owner": "Zhang Jason Gechen",
-     "role": "Chief Strategy Officer",
-     "code": "F",
-     "kind": "other",
-     "shares": 60881,
-     "price": 24.94,
-     "value": 1518372,
-     "after": 1408165,
-     "planned": false,
-     "url": "https://www.sec.gov/Archives/edgar/data/1144879/000114487925000111/xslF345X05/wk-form4_1764367743.xml"
-    },
-    {
-     "id": "0001144879-25-000111:A",
-     "date": "2025-11-25",
-     "filed": "2025-11-28",
-     "owner": "Zhang Jason Gechen",
-     "role": "Chief Strategy Officer",
-     "code": "A",
-     "kind": "other",
-     "shares": 170000,
-     "price": null,
-     "value": null,
-     "after": 1469046,
-     "planned": false,
-     "url": "https://www.sec.gov/Archives/edgar/data/1144879/000114487925000111/xslF345X05/wk-form4_1764367743.xml"
     }
    ],
    "trials": [],
