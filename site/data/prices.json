@@ -5,19 +5,15 @@
   "currency": "USD",
   "exchange": "SNP",
   "type": "INDEX",
-  "last": 7401.2598,
-  "prev_close": 7404.2002,
-  "change": -2.9404,
-  "change_pct": -0.04,
-  "session_date": "2026-12-02",
-  "as_of": "2026-12-02 16:00 ET",
+  "last": 7405.98,
+  "prev_close": 7401.2598,
+  "change": 4.7202,
+  "change_pct": 0.06,
+  "session_date": "2026-12-03",
+  "as_of": "2026-12-03 16:39 ET",
   "high52": 7844.52,
   "low52": 6316.91,
   "closes": [
-   [
-    "2026-11-03",
-    7568.9199
-   ],
    [
     "2026-11-04",
     7688.6201
@@ -97,11 +93,15 @@
    [
     "2026-12-02",
     7401.2598
+   ],
+   [
+    "2026-12-03",
+    7405.98
    ]
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/%5EGSPC",
-  "fetched_at": "2026-12-03 06:02 CET"
+  "fetched_at": "2026-12-04 06:57 CET"
  },
  "^IXIC": {
   "symbol": "^IXIC",
@@ -109,19 +109,15 @@
   "currency": "USD",
   "exchange": "Nasdaq GIDS",
   "type": "INDEX",
-  "last": 24689.0098,
-  "prev_close": 24800.0508,
-  "change": -111.041,
-  "change_pct": -0.45,
-  "session_date": "2026-12-02",
-  "as_of": "2026-12-02 17:15 ET",
+  "last": 24773.0195,
+  "prev_close": 24689.0098,
+  "change": 84.0097,
+  "change_pct": 0.34,
+  "session_date": "2026-12-03",
+  "as_of": "2026-12-03 17:15 ET",
   "high52": 27722.75,
   "low52": 20690.25,
   "closes": [
-   [
-    "2026-11-03",
-    25372.0098
-   ],
    [
     "2026-11-04",
     25736.5098
@@ -201,11 +197,15 @@
    [
     "2026-12-02",
     24689.0098
+   ],
+   [
+    "2026-12-03",
+    24773.0195
    ]
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/%5EIXIC",
-  "fetched_at": "2026-12-03 06:02 CET"
+  "fetched_at": "2026-12-04 06:57 CET"
  },
  "^DJI": {
   "symbol": "^DJI",
@@ -213,19 +213,15 @@
   "currency": "USD",
   "exchange": "DJI",
   "type": "INDEX",
-  "last": 51257.3203,
-  "prev_close": 50935.3281,
-  "change": 321.9922,
-  "change_pct": 0.63,
-  "session_date": "2026-12-02",
-  "as_of": "2026-12-02 16:30 ET",
+  "last": 51156.8711,
+  "prev_close": 51257.3203,
+  "change": -100.4492,
+  "change_pct": -0.2,
+  "session_date": "2026-12-03",
+  "as_of": "2026-12-03 16:39 ET",
   "high52": 54744.33,
   "low52": 45057.28,
   "closes": [
-   [
-    "2026-11-03",
-    51786.7188
-   ],
    [
     "2026-11-04",
     53356.1211
@@ -305,11 +301,15 @@
    [
     "2026-12-02",
     51257.3203
+   ],
+   [
+    "2026-12-03",
+    51156.8711
    ]
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/%5EDJI",
-  "fetched_at": "2026-12-03 06:02 CET"
+  "fetched_at": "2026-12-04 06:57 CET"
  },
  "^RUT": {
   "symbol": "^RUT",
@@ -317,19 +317,15 @@
   "currency": "USD",
   "exchange": "Chicago Options",
   "type": "INDEX",
-  "last": 2781.24,
-  "prev_close": 2766.0601,
-  "change": 15.1799,
-  "change_pct": 0.55,
-  "session_date": "2026-12-02",
-  "as_of": "2026-12-02 16:30 ET",
+  "last": 2778.7,
+  "prev_close": 2781.24,
+  "change": -2.54,
+  "change_pct": -0.09,
+  "session_date": "2026-12-03",
+  "as_of": "2026-12-03 16:30 ET",
   "high52": 3069.71,
   "low52": 2404.99,
   "closes": [
-   [
-    "2026-11-03",
-    2812.45
-   ],
    [
     "2026-11-04",
     2856.95
@@ -409,11 +405,15 @@
    [
     "2026-12-02",
     2781.24
+   ],
+   [
+    "2026-12-03",
+    2778.7
    ]
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/%5ERUT",
-  "fetched_at": "2026-12-03 06:02 CET"
+  "fetched_at": "2026-12-04 06:57 CET"
  },
  "^VIX": {
   "symbol": "^VIX",
@@ -421,19 +421,15 @@
   "currency": "USD",
   "exchange": "Cboe Indices",
   "type": "INDEX",
-  "last": 18.38,
-  "prev_close": 19.26,
-  "change": -0.88,
-  "change_pct": -4.57,
-  "session_date": "2026-12-02",
-  "as_of": "2026-12-02 16:15 ET",
+  "last": 18.46,
+  "prev_close": 18.38,
+  "change": 0.08,
+  "change_pct": 0.44,
+  "session_date": "2026-12-03",
+  "as_of": "2026-12-03 16:15 ET",
   "high52": 40.03,
-  "low52": 13.38,
+  "low52": 0.0,
   "closes": [
-   [
-    "2026-11-02",
-    21.15
-   ],
    [
     "2026-11-03",
     20.83
@@ -521,11 +517,15 @@
    [
     "2026-12-02",
     18.38
+   ],
+   [
+    "2026-12-03",
+    18.46
    ]
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/%5EVIX",
-  "fetched_at": "2026-12-03 06:02 CET"
+  "fetched_at": "2026-12-04 06:57 CET"
  },
  "IWM": {
   "symbol": "IWM",
@@ -533,19 +533,15 @@
   "currency": "USD",
   "exchange": "NYSEArca",
   "type": "ETF",
-  "last": 276.97,
-  "prev_close": 275.52,
-  "change": 1.45,
-  "change_pct": 0.53,
-  "session_date": "2026-12-02",
-  "as_of": "2026-12-02 16:00 ET",
+  "last": 276.71,
+  "prev_close": 276.97,
+  "change": -0.26,
+  "change_pct": -0.09,
+  "session_date": "2026-12-03",
+  "as_of": "2026-12-03 16:00 ET",
   "high52": 305.18,
   "low52": 238.69,
   "closes": [
-   [
-    "2026-11-03",
-    279.79
-   ],
    [
     "2026-11-04",
     284.02
@@ -625,11 +621,15 @@
    [
     "2026-12-02",
     276.97
+   ],
+   [
+    "2026-12-03",
+    276.71
    ]
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/IWM",
-  "fetched_at": "2026-12-03 06:02 CET"
+  "fetched_at": "2026-12-04 06:57 CET"
  },
  "XBI": {
   "symbol": "XBI",
@@ -637,19 +637,15 @@
   "currency": "USD",
   "exchange": "NYSEArca",
   "type": "ETF",
-  "last": 164.29,
-  "prev_close": 160.36,
-  "change": 3.93,
-  "change_pct": 2.45,
-  "session_date": "2026-12-02",
-  "as_of": "2026-12-02 16:00 ET",
+  "last": 164.62,
+  "prev_close": 164.29,
+  "change": 0.33,
+  "change_pct": 0.2,
+  "session_date": "2026-12-03",
+  "as_of": "2026-12-03 16:00 ET",
   "high52": 169.89,
   "low52": 118.19,
   "closes": [
-   [
-    "2026-11-03",
-    154.97
-   ],
    [
     "2026-11-04",
     159.1
@@ -729,11 +725,15 @@
    [
     "2026-12-02",
     164.29
+   ],
+   [
+    "2026-12-03",
+    164.62
    ]
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/XBI",
-  "fetched_at": "2026-12-03 06:02 CET"
+  "fetched_at": "2026-12-04 06:57 CET"
  },
  "IBB": {
   "symbol": "IBB",
@@ -741,19 +741,15 @@
   "currency": "USD",
   "exchange": "NasdaqGM",
   "type": "ETF",
-  "last": 226.34,
-  "prev_close": 219.51,
-  "change": 6.83,
-  "change_pct": 3.11,
-  "session_date": "2026-12-02",
-  "as_of": "2026-12-02 16:00 ET",
-  "high52": 227.215,
+  "last": 226.84,
+  "prev_close": 226.34,
+  "change": 0.5,
+  "change_pct": 0.22,
+  "session_date": "2026-12-03",
+  "as_of": "2026-12-03 16:00 ET",
+  "high52": 227.59,
   "low52": 159.68,
   "closes": [
-   [
-    "2026-11-03",
-    215.47
-   ],
    [
     "2026-11-04",
     221.13
@@ -833,11 +829,15 @@
    [
     "2026-12-02",
     226.34
+   ],
+   [
+    "2026-12-03",
+    226.84
    ]
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/IBB",
-  "fetched_at": "2026-12-03 06:02 CET"
+  "fetched_at": "2026-12-04 06:57 CET"
  },
  "DNA": {
   "symbol": "DNA",
@@ -845,19 +845,15 @@
   "currency": "USD",
   "exchange": "NYSE",
   "type": "EQUITY",
-  "last": 7.94,
-  "prev_close": 7.66,
-  "change": 0.28,
-  "change_pct": 3.66,
-  "session_date": "2026-12-02",
-  "as_of": "2026-12-02 16:00 ET",
+  "last": 8.13,
+  "prev_close": 7.94,
+  "change": 0.19,
+  "change_pct": 2.39,
+  "session_date": "2026-12-03",
+  "as_of": "2026-12-03 16:00 ET",
   "high52": 18.22,
   "low52": 5.37,
   "closes": [
-   [
-    "2026-11-03",
-    10.76
-   ],
    [
     "2026-11-04",
     11.65
@@ -937,11 +933,15 @@
    [
     "2026-12-02",
     7.94
+   ],
+   [
+    "2026-12-03",
+    8.13
    ]
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/DNA",
-  "fetched_at": "2026-12-03 06:02 CET"
+  "fetched_at": "2026-12-04 06:57 CET"
  },
  "INFQ": {
   "symbol": "INFQ",
@@ -949,19 +949,15 @@
   "currency": "USD",
   "exchange": "NYSE",
   "type": "EQUITY",
-  "last": 9.18,
-  "prev_close": 8.06,
-  "change": 1.12,
-  "change_pct": 13.9,
-  "session_date": "2026-12-02",
-  "as_of": "2026-12-02 16:00 ET",
+  "last": 10.1,
+  "prev_close": 9.18,
+  "change": 0.92,
+  "change_pct": 10.02,
+  "session_date": "2026-12-03",
+  "as_of": "2026-12-03 16:00 ET",
   "high52": 21.28,
   "low52": 5.77,
   "closes": [
-   [
-    "2026-11-03",
-    8.44
-   ],
    [
     "2026-11-04",
     8.56
@@ -1041,11 +1037,15 @@
    [
     "2026-12-02",
     9.18
+   ],
+   [
+    "2026-12-03",
+    10.1
    ]
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/INFQ",
-  "fetched_at": "2026-12-03 06:02 CET"
+  "fetched_at": "2026-12-04 06:57 CET"
  },
  "ABSI": {
   "symbol": "ABSI",
@@ -1053,19 +1053,15 @@
   "currency": "USD",
   "exchange": "NasdaqGS",
   "type": "EQUITY",
-  "last": 10.77,
-  "prev_close": 10.01,
-  "change": 0.76,
-  "change_pct": 7.59,
-  "session_date": "2026-12-02",
-  "as_of": "2026-12-02 16:00 ET",
+  "last": 10.61,
+  "prev_close": 10.77,
+  "change": -0.16,
+  "change_pct": -1.49,
+  "session_date": "2026-12-03",
+  "as_of": "2026-12-03 16:00 ET",
   "high52": 12.545,
   "low52": 2.24,
   "closes": [
-   [
-    "2026-11-03",
-    10.0
-   ],
    [
     "2026-11-04",
     10.48
@@ -1145,11 +1141,15 @@
    [
     "2026-12-02",
     10.77
+   ],
+   [
+    "2026-12-03",
+    10.61
    ]
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/ABSI",
-  "fetched_at": "2026-12-03 06:02 CET"
+  "fetched_at": "2026-12-04 06:57 CET"
  },
  "CDXS": {
   "symbol": "CDXS",
@@ -1157,19 +1157,15 @@
   "currency": "USD",
   "exchange": "NasdaqGS",
   "type": "EQUITY",
-  "last": 1.25,
-  "prev_close": 1.28,
-  "change": -0.03,
-  "change_pct": -2.34,
-  "session_date": "2026-12-02",
-  "as_of": "2026-12-02 16:00 ET",
+  "last": 1.37,
+  "prev_close": 1.25,
+  "change": 0.12,
+  "change_pct": 9.6,
+  "session_date": "2026-12-03",
+  "as_of": "2026-12-03 16:00 ET",
   "high52": 2.98,
   "low52": 0.9,
   "closes": [
-   [
-    "2026-11-03",
-    1.08
-   ],
    [
     "2026-11-04",
     1.08
@@ -1249,11 +1245,15 @@
    [
     "2026-12-02",
     1.25
+   ],
+   [
+    "2026-12-03",
+    1.37
    ]
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/CDXS",
-  "fetched_at": "2026-12-03 06:02 CET"
+  "fetched_at": "2026-12-04 06:57 CET"
  },
  "SANA": {
   "symbol": "SANA",
@@ -1261,19 +1261,15 @@
   "currency": "USD",
   "exchange": "NasdaqGS",
   "type": "EQUITY",
-  "last": 2.75,
-  "prev_close": 2.5,
-  "change": 0.25,
-  "change_pct": 10.0,
-  "session_date": "2026-12-02",
-  "as_of": "2026-12-02 16:00 ET",
+  "last": 2.77,
+  "prev_close": 2.75,
+  "change": 0.02,
+  "change_pct": 0.73,
+  "session_date": "2026-12-03",
+  "as_of": "2026-12-03 16:00 ET",
   "high52": 5.49,
   "low52": 1.565,
   "closes": [
-   [
-    "2026-11-03",
-    2.44
-   ],
    [
     "2026-11-04",
     2.56
@@ -1353,11 +1349,15 @@
    [
     "2026-12-02",
     2.75
+   ],
+   [
+    "2026-12-03",
+    2.77
    ]
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/SANA",
-  "fetched_at": "2026-12-03 06:02 CET"
+  "fetched_at": "2026-12-04 06:57 CET"
  },
  "RGTI": {
   "symbol": "RGTI",
@@ -1365,19 +1365,15 @@
   "currency": "USD",
   "exchange": "NasdaqCM",
   "type": "EQUITY",
-  "last": 10.36,
-  "prev_close": 9.92,
-  "change": 0.44,
-  "change_pct": 4.44,
-  "session_date": "2026-12-02",
-  "as_of": "2026-12-02 16:00 ET",
+  "last": 12.03,
+  "prev_close": 10.36,
+  "change": 1.67,
+  "change_pct": 16.12,
+  "session_date": "2026-12-03",
+  "as_of": "2026-12-03 16:00 ET",
   "high52": 30.205,
   "low52": 6.87,
   "closes": [
-   [
-    "2026-11-03",
-    11.085
-   ],
    [
     "2026-11-04",
     11.21
@@ -1457,11 +1453,15 @@
    [
     "2026-12-02",
     10.36
+   ],
+   [
+    "2026-12-03",
+    12.03
    ]
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/RGTI",
-  "fetched_at": "2026-12-03 06:02 CET"
+  "fetched_at": "2026-12-04 06:57 CET"
  },
  "QBTS": {
   "symbol": "QBTS",
@@ -1469,19 +1469,15 @@
   "currency": "USD",
   "exchange": "NasdaqGS",
   "type": "EQUITY",
-  "last": 9.38,
-  "prev_close": 8.8,
-  "change": 0.58,
-  "change_pct": 6.59,
-  "session_date": "2026-12-02",
-  "as_of": "2026-12-02 16:00 ET",
+  "last": 10.64,
+  "prev_close": 9.38,
+  "change": 1.26,
+  "change_pct": 13.43,
+  "session_date": "2026-12-03",
+  "as_of": "2026-12-03 16:00 ET",
   "high52": 32.39,
   "low52": 6.075,
   "closes": [
-   [
-    "2026-11-03",
-    10.37
-   ],
    [
     "2026-11-04",
     10.38
@@ -1561,11 +1557,15 @@
    [
     "2026-12-02",
     9.38
+   ],
+   [
+    "2026-12-03",
+    10.64
    ]
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/QBTS",
-  "fetched_at": "2026-12-03 06:02 CET"
+  "fetched_at": "2026-12-04 06:57 CET"
  },
  "QUBT": {
   "symbol": "QUBT",
@@ -1573,19 +1573,15 @@
   "currency": "USD",
   "exchange": "NasdaqCM",
   "type": "EQUITY",
-  "last": 5.55,
-  "prev_close": 5.33,
-  "change": 0.22,
-  "change_pct": 4.13,
-  "session_date": "2026-12-02",
-  "as_of": "2026-12-02 16:00 ET",
+  "last": 6.21,
+  "prev_close": 5.55,
+  "change": 0.66,
+  "change_pct": 11.89,
+  "session_date": "2026-12-03",
+  "as_of": "2026-12-03 16:00 ET",
   "high52": 14.45,
   "low52": 3.98,
   "closes": [
-   [
-    "2026-11-03",
-    6.43
-   ],
    [
     "2026-11-04",
     6.43
@@ -1665,11 +1661,15 @@
    [
     "2026-12-02",
     5.55
+   ],
+   [
+    "2026-12-03",
+    6.21
    ]
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/QUBT",
-  "fetched_at": "2026-12-03 06:02 CET"
+  "fetched_at": "2026-12-04 06:57 CET"
  },
  "NVDA": {
   "symbol": "NVDA",
@@ -1677,19 +1677,15 @@
   "currency": "USD",
   "exchange": "NasdaqGS",
   "type": "EQUITY",
-  "last": 151.72,
-  "prev_close": 156.67,
-  "change": -4.95,
-  "change_pct": -3.16,
-  "session_date": "2026-12-02",
-  "as_of": "2026-12-02 16:00 ET",
+  "last": 150.57,
+  "prev_close": 151.72,
+  "change": -1.15,
+  "change_pct": -0.76,
+  "session_date": "2026-12-03",
+  "as_of": "2026-12-03 16:00 ET",
   "high52": 243.37,
   "low52": 124.5,
   "closes": [
-   [
-    "2026-11-03",
-    206.69
-   ],
    [
     "2026-11-04",
     200.13
@@ -1769,11 +1765,15 @@
    [
     "2026-12-02",
     151.72
+   ],
+   [
+    "2026-12-03",
+    150.57
    ]
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/NVDA",
-  "fetched_at": "2026-12-03 06:02 CET"
+  "fetched_at": "2026-12-04 06:57 CET"
  },
  "IONQ": {
   "symbol": "IONQ",
@@ -1781,19 +1781,15 @@
   "currency": "USD",
   "exchange": "NYSE",
   "type": "EQUITY",
-  "last": 28.79,
-  "prev_close": 27.89,
-  "change": 0.9,
-  "change_pct": 3.23,
-  "session_date": "2026-12-02",
-  "as_of": "2026-12-02 16:00 ET",
+  "last": 34.64,
+  "prev_close": 28.79,
+  "change": 5.85,
+  "change_pct": 20.32,
+  "session_date": "2026-12-03",
+  "as_of": "2026-12-03 16:00 ET",
   "high52": 73.65,
   "low52": 20.28,
   "closes": [
-   [
-    "2026-11-03",
-    29.99
-   ],
    [
     "2026-11-04",
     29.54
@@ -1873,11 +1869,15 @@
    [
     "2026-12-02",
     28.79
+   ],
+   [
+    "2026-12-03",
+    34.64
    ]
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/IONQ",
-  "fetched_at": "2026-12-03 06:02 CET"
+  "fetched_at": "2026-12-04 06:57 CET"
  },
  "TWST": {
   "symbol": "TWST",
@@ -1885,19 +1885,15 @@
   "currency": "USD",
   "exchange": "NasdaqGS",
   "type": "EQUITY",
-  "last": 118.15,
-  "prev_close": 115.06,
-  "change": 3.09,
-  "change_pct": 2.69,
-  "session_date": "2026-12-02",
-  "as_of": "2026-12-02 16:00 ET",
+  "last": 118.18,
+  "prev_close": 118.15,
+  "change": 0.03,
+  "change_pct": 0.03,
+  "session_date": "2026-12-03",
+  "as_of": "2026-12-03 16:00 ET",
   "high52": 219.71,
-  "low52": 29.6,
+  "low52": 30.21,
   "closes": [
-   [
-    "2026-11-03",
-    140.3
-   ],
    [
     "2026-11-04",
     142.58
@@ -1977,11 +1973,15 @@
    [
     "2026-12-02",
     118.15
+   ],
+   [
+    "2026-12-03",
+    118.18
    ]
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/TWST",
-  "fetched_at": "2026-12-03 06:02 CET"
+  "fetched_at": "2026-12-04 06:57 CET"
  },
  "RXRX": {
   "symbol": "RXRX",
@@ -1989,19 +1989,15 @@
   "currency": "USD",
   "exchange": "NasdaqGS",
   "type": "EQUITY",
-  "last": 3.44,
-  "prev_close": 3.33,
-  "change": 0.11,
-  "change_pct": 3.3,
-  "session_date": "2026-12-02",
-  "as_of": "2026-12-02 16:00 ET",
+  "last": 3.49,
+  "prev_close": 3.44,
+  "change": 0.05,
+  "change_pct": 1.45,
+  "session_date": "2026-12-03",
+  "as_of": "2026-12-03 16:00 ET",
   "high52": 5.24,
   "low52": 2.4,
   "closes": [
-   [
-    "2026-11-03",
-    3.68
-   ],
    [
     "2026-11-04",
     3.88
@@ -2081,11 +2077,15 @@
    [
     "2026-12-02",
     3.44
+   ],
+   [
+    "2026-12-03",
+    3.49
    ]
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/RXRX",
-  "fetched_at": "2026-12-03 06:02 CET"
+  "fetched_at": "2026-12-04 06:57 CET"
  },
  "ABCL": {
   "symbol": "ABCL",
@@ -2093,19 +2093,15 @@
   "currency": "USD",
   "exchange": "NasdaqGS",
   "type": "EQUITY",
-  "last": 12.22,
-  "prev_close": 11.67,
-  "change": 0.55,
-  "change_pct": 4.71,
-  "session_date": "2026-12-02",
-  "as_of": "2026-12-02 16:00 ET",
+  "last": 12.13,
+  "prev_close": 12.22,
+  "change": -0.09,
+  "change_pct": -0.74,
+  "session_date": "2026-12-03",
+  "as_of": "2026-12-03 16:00 ET",
   "high52": 15.015,
   "low52": 2.745,
   "closes": [
-   [
-    "2026-11-03",
-    12.18
-   ],
    [
     "2026-11-04",
     12.28
@@ -2185,11 +2181,15 @@
    [
     "2026-12-02",
     12.22
+   ],
+   [
+    "2026-12-03",
+    12.13
    ]
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/ABCL",
-  "fetched_at": "2026-12-03 06:02 CET"
+  "fetched_at": "2026-12-04 06:57 CET"
  },
  "BEAM": {
   "symbol": "BEAM",
@@ -2197,19 +2197,15 @@
   "currency": "USD",
   "exchange": "NasdaqGS",
   "type": "EQUITY",
-  "last": 27.78,
-  "prev_close": 26.18,
-  "change": 1.6,
-  "change_pct": 6.11,
-  "session_date": "2026-12-02",
-  "as_of": "2026-12-02 16:00 ET",
+  "last": 28.51,
+  "prev_close": 27.78,
+  "change": 0.73,
+  "change_pct": 2.63,
+  "session_date": "2026-12-03",
+  "as_of": "2026-12-03 16:00 ET",
   "high52": 38.26,
   "low52": 20.44,
   "closes": [
-   [
-    "2026-11-03",
-    26.33
-   ],
    [
     "2026-11-04",
     27.79
@@ -2289,11 +2285,15 @@
    [
     "2026-12-02",
     27.78
+   ],
+   [
+    "2026-12-03",
+    28.51
    ]
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/BEAM",
-  "fetched_at": "2026-12-03 06:02 CET"
+  "fetched_at": "2026-12-04 06:57 CET"
  },
  "NTLA": {
   "symbol": "NTLA",
@@ -2301,19 +2301,15 @@
   "currency": "USD",
   "exchange": "NasdaqGM",
   "type": "EQUITY",
-  "last": 11.495,
-  "prev_close": 10.86,
-  "change": 0.635,
-  "change_pct": 5.85,
-  "session_date": "2026-12-02",
-  "as_of": "2026-12-02 16:00 ET",
+  "last": 11.52,
+  "prev_close": 11.495,
+  "change": 0.025,
+  "change_pct": 0.22,
+  "session_date": "2026-12-03",
+  "as_of": "2026-12-03 16:00 ET",
   "high52": 18.48,
-  "low52": 8.13,
+  "low52": 8.74,
   "closes": [
-   [
-    "2026-11-03",
-    11.86
-   ],
    [
     "2026-11-04",
     12.31
@@ -2393,11 +2389,15 @@
    [
     "2026-12-02",
     11.495
+   ],
+   [
+    "2026-12-03",
+    11.52
    ]
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/NTLA",
-  "fetched_at": "2026-12-03 06:02 CET"
+  "fetched_at": "2026-12-04 06:57 CET"
  },
  "PACB": {
   "symbol": "PACB",
@@ -2405,19 +2405,15 @@
   "currency": "USD",
   "exchange": "NasdaqGS",
   "type": "EQUITY",
-  "last": 1.71,
-  "prev_close": 1.6,
-  "change": 0.11,
-  "change_pct": 6.87,
-  "session_date": "2026-12-02",
-  "as_of": "2026-12-02 16:00 ET",
+  "last": 1.76,
+  "prev_close": 1.71,
+  "change": 0.05,
+  "change_pct": 2.92,
+  "session_date": "2026-12-03",
+  "as_of": "2026-12-03 16:00 ET",
   "high52": 3.44,
   "low52": 1.07,
   "closes": [
-   [
-    "2026-11-03",
-    2.44
-   ],
    [
     "2026-11-04",
     2.55
@@ -2497,11 +2493,15 @@
    [
     "2026-12-02",
     1.71
+   ],
+   [
+    "2026-12-03",
+    1.76
    ]
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/PACB",
-  "fetched_at": "2026-12-03 06:02 CET"
+  "fetched_at": "2026-12-04 06:57 CET"
  },
  "SDGR": {
   "symbol": "SDGR",
@@ -2509,19 +2509,15 @@
   "currency": "USD",
   "exchange": "NasdaqGS",
   "type": "EQUITY",
-  "last": 28.81,
-  "prev_close": 27.32,
-  "change": 1.49,
-  "change_pct": 5.45,
-  "session_date": "2026-12-02",
-  "as_of": "2026-12-02 16:00 ET",
+  "last": 25.5,
+  "prev_close": 28.81,
+  "change": -3.31,
+  "change_pct": -11.49,
+  "session_date": "2026-12-03",
+  "as_of": "2026-12-03 16:00 ET",
   "high52": 34.0,
   "low52": 10.945,
   "closes": [
-   [
-    "2026-11-03",
-    27.18
-   ],
    [
     "2026-11-04",
     28.52
@@ -2601,11 +2597,15 @@
    [
     "2026-12-02",
     28.81
+   ],
+   [
+    "2026-12-03",
+    25.5
    ]
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/SDGR",
-  "fetched_at": "2026-12-03 06:02 CET"
+  "fetched_at": "2026-12-04 06:57 CET"
  },
  "RKLB": {
   "symbol": "RKLB",
@@ -2613,19 +2613,15 @@
   "currency": "USD",
   "exchange": "NasdaqGS",
   "type": "EQUITY",
-  "last": 58.56,
-  "prev_close": 58.19,
-  "change": 0.37,
-  "change_pct": 0.64,
-  "session_date": "2026-12-02",
-  "as_of": "2026-12-02 16:00 ET",
+  "last": 60.13,
+  "prev_close": 58.56,
+  "change": 1.57,
+  "change_pct": 2.68,
+  "session_date": "2026-12-03",
+  "as_of": "2026-12-03 16:00 ET",
   "high52": 151.0,
-  "low52": 41.5,
+  "low52": 42.12,
   "closes": [
-   [
-    "2026-11-03",
-    54.43
-   ],
    [
     "2026-11-04",
     52.37
@@ -2705,11 +2701,15 @@
    [
     "2026-12-02",
     58.56
+   ],
+   [
+    "2026-12-03",
+    60.13
    ]
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/RKLB",
-  "fetched_at": "2026-12-03 06:02 CET"
+  "fetched_at": "2026-12-04 06:57 CET"
  },
  "ASTS": {
   "symbol": "ASTS",
@@ -2717,19 +2717,15 @@
   "currency": "USD",
   "exchange": "NasdaqGS",
   "type": "EQUITY",
-  "last": 30.13,
-  "prev_close": 29.55,
-  "change": 0.58,
-  "change_pct": 1.96,
-  "session_date": "2026-12-02",
-  "as_of": "2026-12-02 16:00 ET",
+  "last": 30.39,
+  "prev_close": 30.13,
+  "change": 0.26,
+  "change_pct": 0.86,
+  "session_date": "2026-12-03",
+  "as_of": "2026-12-03 16:00 ET",
   "high52": 133.86,
   "low52": 22.5,
   "closes": [
-   [
-    "2026-11-03",
-    37.15
-   ],
    [
     "2026-11-04",
     35.62
@@ -2809,11 +2805,15 @@
    [
     "2026-12-02",
     30.13
+   ],
+   [
+    "2026-12-03",
+    30.39
    ]
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/ASTS",
-  "fetched_at": "2026-12-03 06:02 CET"
+  "fetched_at": "2026-12-04 06:57 CET"
  },
  "LUNR": {
   "symbol": "LUNR",
@@ -2821,19 +2821,15 @@
   "currency": "USD",
   "exchange": "NasdaqGM",
   "type": "EQUITY",
-  "last": 11.27,
-  "prev_close": 11.42,
-  "change": -0.15,
-  "change_pct": -1.31,
-  "session_date": "2026-12-02",
-  "as_of": "2026-12-02 16:00 ET",
+  "last": 11.24,
+  "prev_close": 11.27,
+  "change": -0.03,
+  "change_pct": -0.27,
+  "session_date": "2026-12-03",
+  "as_of": "2026-12-03 16:00 ET",
   "high52": 46.75,
   "low52": 8.005,
   "closes": [
-   [
-    "2026-11-03",
-    10.48
-   ],
    [
     "2026-11-04",
     9.93
@@ -2913,11 +2909,15 @@
    [
     "2026-12-02",
     11.27
+   ],
+   [
+    "2026-12-03",
+    11.24
    ]
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/LUNR",
-  "fetched_at": "2026-12-03 06:02 CET"
+  "fetched_at": "2026-12-04 06:57 CET"
  },
  "RDW": {
   "symbol": "RDW",
@@ -2925,19 +2925,15 @@
   "currency": "USD",
   "exchange": "NYSE",
   "type": "EQUITY",
-  "last": 7.1,
-  "prev_close": 7.06,
-  "change": 0.04,
-  "change_pct": 0.57,
-  "session_date": "2026-12-02",
-  "as_of": "2026-12-02 16:00 ET",
+  "last": 7.34,
+  "prev_close": 7.1,
+  "change": 0.24,
+  "change_pct": 3.38,
+  "session_date": "2026-12-03",
+  "as_of": "2026-12-03 16:00 ET",
   "high52": 26.64,
-  "low52": 5.18,
+  "low52": 5.395,
   "closes": [
-   [
-    "2026-11-03",
-    8.12
-   ],
    [
     "2026-11-04",
     7.72
@@ -3017,11 +3013,15 @@
    [
     "2026-12-02",
     7.1
+   ],
+   [
+    "2026-12-03",
+    7.34
    ]
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/RDW",
-  "fetched_at": "2026-12-03 06:02 CET"
+  "fetched_at": "2026-12-04 06:57 CET"
  },
  "PL": {
   "symbol": "PL",
@@ -3029,19 +3029,15 @@
   "currency": "USD",
   "exchange": "NYSE",
   "type": "EQUITY",
-  "last": 12.04,
-  "prev_close": 12.06,
-  "change": -0.02,
-  "change_pct": -0.17,
-  "session_date": "2026-12-02",
-  "as_of": "2026-12-02 16:00 ET",
+  "last": 12.19,
+  "prev_close": 12.04,
+  "change": 0.15,
+  "change_pct": 1.25,
+  "session_date": "2026-12-03",
+  "as_of": "2026-12-03 16:00 ET",
   "high52": 51.76,
   "low52": 9.71,
   "closes": [
-   [
-    "2026-11-03",
-    13.51
-   ],
    [
     "2026-11-04",
     12.65
@@ -3121,11 +3117,15 @@
    [
     "2026-12-02",
     12.04
+   ],
+   [
+    "2026-12-03",
+    12.19
    ]
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/PL",
-  "fetched_at": "2026-12-03 06:02 CET"
+  "fetched_at": "2026-12-04 06:57 CET"
  },
  "BKSY": {
   "symbol": "BKSY",
@@ -3133,19 +3133,15 @@
   "currency": "USD",
   "exchange": "NYSE",
   "type": "EQUITY",
-  "last": 17.97,
-  "prev_close": 18.64,
-  "change": -0.67,
-  "change_pct": -3.59,
-  "session_date": "2026-12-02",
-  "as_of": "2026-12-02 16:00 ET",
+  "last": 17.42,
+  "prev_close": 17.97,
+  "change": -0.55,
+  "change_pct": -3.06,
+  "session_date": "2026-12-03",
+  "as_of": "2026-12-03 16:00 ET",
   "high52": 52.88,
   "low52": 14.62,
   "closes": [
-   [
-    "2026-11-03",
-    17.44
-   ],
    [
     "2026-11-04",
     16.77
@@ -3225,11 +3221,15 @@
    [
     "2026-12-02",
     17.97
+   ],
+   [
+    "2026-12-03",
+    17.42
    ]
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/BKSY",
-  "fetched_at": "2026-12-03 06:02 CET"
+  "fetched_at": "2026-12-04 06:57 CET"
  },
  "OKLO": {
   "symbol": "OKLO",
@@ -3237,19 +3237,15 @@
   "currency": "USD",
   "exchange": "NYSE",
   "type": "EQUITY",
-  "last": 22.68,
-  "prev_close": 23.06,
-  "change": -0.38,
-  "change_pct": -1.65,
-  "session_date": "2026-12-02",
-  "as_of": "2026-12-02 16:00 ET",
+  "last": 22.72,
+  "prev_close": 22.68,
+  "change": 0.04,
+  "change_pct": 0.18,
+  "session_date": "2026-12-03",
+  "as_of": "2026-12-03 16:00 ET",
   "high52": 115.72,
   "low52": 17.28,
   "closes": [
-   [
-    "2026-11-03",
-    23.49
-   ],
    [
     "2026-11-04",
     22.12
@@ -3329,11 +3325,15 @@
    [
     "2026-12-02",
     22.68
+   ],
+   [
+    "2026-12-03",
+    22.72
    ]
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/OKLO",
-  "fetched_at": "2026-12-03 06:02 CET"
+  "fetched_at": "2026-12-04 06:57 CET"
  },
  "SMR": {
   "symbol": "SMR",
@@ -3341,19 +3341,15 @@
   "currency": "USD",
   "exchange": "NYSE",
   "type": "EQUITY",
-  "last": 3.84,
-  "prev_close": 3.85,
-  "change": -0.01,
-  "change_pct": -0.26,
-  "session_date": "2026-12-02",
-  "as_of": "2026-12-02 16:00 ET",
+  "last": 3.91,
+  "prev_close": 3.84,
+  "change": 0.07,
+  "change_pct": 1.82,
+  "session_date": "2026-12-03",
+  "as_of": "2026-12-03 16:00 ET",
   "high52": 23.35,
   "low52": 2.97,
   "closes": [
-   [
-    "2026-11-03",
-    5.37
-   ],
    [
     "2026-11-04",
     5.13
@@ -3433,11 +3429,15 @@
    [
     "2026-12-02",
     3.84
+   ],
+   [
+    "2026-12-03",
+    3.91
    ]
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/SMR",
-  "fetched_at": "2026-12-03 06:02 CET"
+  "fetched_at": "2026-12-04 06:57 CET"
  },
  "NNE": {
   "symbol": "NNE",
@@ -3445,19 +3445,15 @@
   "currency": "USD",
   "exchange": "NasdaqCM",
   "type": "EQUITY",
-  "last": 9.97,
-  "prev_close": 10.55,
-  "change": -0.58,
-  "change_pct": -5.5,
-  "session_date": "2026-12-02",
-  "as_of": "2026-12-02 16:00 ET",
+  "last": 9.96,
+  "prev_close": 9.97,
+  "change": -0.01,
+  "change_pct": -0.1,
+  "session_date": "2026-12-03",
+  "as_of": "2026-12-03 16:00 ET",
   "high52": 39.87,
   "low52": 7.97,
   "closes": [
-   [
-    "2026-11-03",
-    11.43
-   ],
    [
     "2026-11-04",
     10.95
@@ -3537,11 +3533,15 @@
    [
     "2026-12-02",
     9.97
+   ],
+   [
+    "2026-12-03",
+    9.96
    ]
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/NNE",
-  "fetched_at": "2026-12-03 06:02 CET"
+  "fetched_at": "2026-12-04 06:57 CET"
  },
  "LEU": {
   "symbol": "LEU",
@@ -3549,19 +3549,15 @@
   "currency": "USD",
   "exchange": "NYSE",
   "type": "EQUITY",
-  "last": 88.3,
-  "prev_close": 91.72,
-  "change": -3.42,
-  "change_pct": -3.73,
-  "session_date": "2026-12-02",
-  "as_of": "2026-12-02 16:00 ET",
+  "last": 90.96,
+  "prev_close": 88.3,
+  "change": 2.66,
+  "change_pct": 3.01,
+  "session_date": "2026-12-03",
+  "as_of": "2026-12-03 16:00 ET",
   "high52": 345.6,
   "low52": 75.91,
   "closes": [
-   [
-    "2026-11-03",
-    95.67
-   ],
    [
     "2026-11-04",
     92.58
@@ -3641,11 +3637,15 @@
    [
     "2026-12-02",
     88.3
+   ],
+   [
+    "2026-12-03",
+    90.96
    ]
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/LEU",
-  "fetched_at": "2026-12-03 06:02 CET"
+  "fetched_at": "2026-12-04 06:57 CET"
  },
  "UUUU": {
   "symbol": "UUUU",
@@ -3653,19 +3653,15 @@
   "currency": "USD",
   "exchange": "NYSE American",
   "type": "EQUITY",
-  "last": 6.44,
-  "prev_close": 6.36,
-  "change": 0.08,
-  "change_pct": 1.26,
-  "session_date": "2026-12-02",
-  "as_of": "2026-12-02 16:00 ET",
+  "last": 6.35,
+  "prev_close": 6.44,
+  "change": -0.09,
+  "change_pct": -1.4,
+  "session_date": "2026-12-03",
+  "as_of": "2026-12-03 16:00 ET",
   "high52": 27.9,
   "low52": 4.73,
   "closes": [
-   [
-    "2026-11-03",
-    7.24
-   ],
    [
     "2026-11-04",
     7.18
@@ -3745,11 +3741,15 @@
    [
     "2026-12-02",
     6.44
+   ],
+   [
+    "2026-12-03",
+    6.35
    ]
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/UUUU",
-  "fetched_at": "2026-12-03 06:02 CET"
+  "fetched_at": "2026-12-04 06:57 CET"
  },
  "RCAT": {
   "symbol": "RCAT",
@@ -3757,19 +3757,15 @@
   "currency": "USD",
   "exchange": "NasdaqCM",
   "type": "EQUITY",
-  "last": 2.46,
-  "prev_close": 2.52,
-  "change": -0.06,
-  "change_pct": -2.38,
-  "session_date": "2026-12-02",
-  "as_of": "2026-12-02 16:00 ET",
+  "last": 2.56,
+  "prev_close": 2.46,
+  "change": 0.1,
+  "change_pct": 4.07,
+  "session_date": "2026-12-03",
+  "as_of": "2026-12-03 16:00 ET",
   "high52": 18.78,
   "low52": 1.56,
   "closes": [
-   [
-    "2026-11-03",
-    4.46
-   ],
    [
     "2026-11-04",
     4.0
@@ -3849,11 +3845,15 @@
    [
     "2026-12-02",
     2.46
+   ],
+   [
+    "2026-12-03",
+    2.56
    ]
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/RCAT",
-  "fetched_at": "2026-12-03 06:02 CET"
+  "fetched_at": "2026-12-04 06:57 CET"
  },
  "KTOS": {
   "symbol": "KTOS",
@@ -3861,19 +3861,15 @@
   "currency": "USD",
   "exchange": "NasdaqGS",
   "type": "EQUITY",
-  "last": 31.33,
-  "prev_close": 31.09,
-  "change": 0.24,
-  "change_pct": 0.77,
-  "session_date": "2026-12-02",
-  "as_of": "2026-12-02 16:00 ET",
+  "last": 32.15,
+  "prev_close": 31.33,
+  "change": 0.82,
+  "change_pct": 2.62,
+  "session_date": "2026-12-03",
+  "as_of": "2026-12-03 16:00 ET",
   "high52": 134.0,
   "low52": 26.6,
   "closes": [
-   [
-    "2026-11-03",
-    40.99
-   ],
    [
     "2026-11-04",
     35.96
@@ -3953,11 +3949,15 @@
    [
     "2026-12-02",
     31.33
+   ],
+   [
+    "2026-12-03",
+    32.15
    ]
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/KTOS",
-  "fetched_at": "2026-12-03 06:02 CET"
+  "fetched_at": "2026-12-04 06:57 CET"
  },
  "AVAV": {
   "symbol": "AVAV",
@@ -3965,19 +3965,15 @@
   "currency": "USD",
   "exchange": "NasdaqGS",
   "type": "EQUITY",
-  "last": 103.71,
-  "prev_close": 102.93,
-  "change": 0.78,
-  "change_pct": 0.76,
-  "session_date": "2026-12-02",
-  "as_of": "2026-12-02 16:00 ET",
+  "last": 108.66,
+  "prev_close": 103.71,
+  "change": 4.95,
+  "change_pct": 4.77,
+  "session_date": "2026-12-03",
+  "as_of": "2026-12-03 16:00 ET",
   "high52": 408.25,
   "low52": 84.27,
   "closes": [
-   [
-    "2026-11-03",
-    123.53
-   ],
    [
     "2026-11-04",
     113.23
@@ -4057,11 +4053,15 @@
    [
     "2026-12-02",
     103.71
+   ],
+   [
+    "2026-12-03",
+    108.66
    ]
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/AVAV",
-  "fetched_at": "2026-12-03 06:02 CET"
+  "fetched_at": "2026-12-04 06:57 CET"
  },
  "ONDS": {
   "symbol": "ONDS",
@@ -4069,19 +4069,15 @@
   "currency": "USD",
   "exchange": "NasdaqCM",
   "type": "EQUITY",
-  "last": 4.36,
-  "prev_close": 4.31,
-  "change": 0.05,
-  "change_pct": 1.16,
-  "session_date": "2026-12-02",
-  "as_of": "2026-12-02 16:00 ET",
+  "last": 4.45,
+  "prev_close": 4.36,
+  "change": 0.09,
+  "change_pct": 2.06,
+  "session_date": "2026-12-03",
+  "as_of": "2026-12-03 16:00 ET",
   "high52": 15.28,
   "low52": 3.48,
   "closes": [
-   [
-    "2026-11-03",
-    5.79
-   ],
    [
     "2026-11-04",
     5.27
@@ -4161,11 +4157,15 @@
    [
     "2026-12-02",
     4.36
+   ],
+   [
+    "2026-12-03",
+    4.45
    ]
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/ONDS",
-  "fetched_at": "2026-12-03 06:02 CET"
+  "fetched_at": "2026-12-04 06:57 CET"
  },
  "SERV": {
   "symbol": "SERV",
@@ -4173,19 +4173,15 @@
   "currency": "USD",
   "exchange": "NasdaqCM",
   "type": "EQUITY",
-  "last": 2.59,
-  "prev_close": 2.54,
-  "change": 0.05,
-  "change_pct": 1.97,
-  "session_date": "2026-12-02",
-  "as_of": "2026-12-02 16:00 ET",
+  "last": 2.48,
+  "prev_close": 2.59,
+  "change": -0.11,
+  "change_pct": -4.25,
+  "session_date": "2026-12-03",
+  "as_of": "2026-12-03 16:00 ET",
   "high52": 16.08,
   "low52": 2.03,
   "closes": [
-   [
-    "2026-11-03",
-    2.61
-   ],
    [
     "2026-11-04",
     2.65
@@ -4265,11 +4261,15 @@
    [
     "2026-12-02",
     2.59
+   ],
+   [
+    "2026-12-03",
+    2.48
    ]
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/SERV",
-  "fetched_at": "2026-12-03 06:02 CET"
+  "fetched_at": "2026-12-04 06:57 CET"
  },
  "CRSP": {
   "symbol": "CRSP",
@@ -4277,19 +4277,15 @@
   "currency": "USD",
   "exchange": "NasdaqGM",
   "type": "EQUITY",
-  "last": 46.94,
-  "prev_close": 45.6,
-  "change": 1.34,
-  "change_pct": 2.94,
-  "session_date": "2026-12-02",
-  "as_of": "2026-12-02 16:00 ET",
+  "last": 47.27,
+  "prev_close": 46.94,
+  "change": 0.33,
+  "change_pct": 0.7,
+  "session_date": "2026-12-03",
+  "as_of": "2026-12-03 16:00 ET",
   "high52": 63.45,
   "low52": 38.15,
   "closes": [
-   [
-    "2026-11-03",
-    49.99
-   ],
    [
     "2026-11-04",
     51.775
@@ -4369,11 +4365,15 @@
    [
     "2026-12-02",
     46.94
+   ],
+   [
+    "2026-12-03",
+    47.27
    ]
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/CRSP",
-  "fetched_at": "2026-12-03 06:02 CET"
+  "fetched_at": "2026-12-04 06:57 CET"
  },
  "EDIT": {
   "symbol": "EDIT",
@@ -4381,19 +4381,15 @@
   "currency": "USD",
   "exchange": "NasdaqGS",
   "type": "EQUITY",
-  "last": 2.03,
-  "prev_close": 1.95,
-  "change": 0.08,
-  "change_pct": 4.1,
-  "session_date": "2026-12-02",
-  "as_of": "2026-12-02 16:00 ET",
+  "last": 1.95,
+  "prev_close": 2.03,
+  "change": -0.08,
+  "change_pct": -3.94,
+  "session_date": "2026-12-03",
+  "as_of": "2026-12-03 16:00 ET",
   "high52": 3.94,
   "low52": 1.585,
   "closes": [
-   [
-    "2026-11-03",
-    2.6
-   ],
    [
     "2026-11-04",
     2.72
@@ -4473,11 +4469,15 @@
    [
     "2026-12-02",
     2.03
+   ],
+   [
+    "2026-12-03",
+    1.95
    ]
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/EDIT",
-  "fetched_at": "2026-12-03 06:02 CET"
+  "fetched_at": "2026-12-04 06:57 CET"
  },
  "PRME": {
   "symbol": "PRME",
@@ -4485,19 +4485,15 @@
   "currency": "USD",
   "exchange": "NasdaqGM",
   "type": "EQUITY",
-  "last": 4.93,
-  "prev_close": 4.61,
-  "change": 0.32,
-  "change_pct": 6.94,
-  "session_date": "2026-12-02",
-  "as_of": "2026-12-02 16:00 ET",
+  "last": 4.84,
+  "prev_close": 4.93,
+  "change": -0.09,
+  "change_pct": -1.83,
+  "session_date": "2026-12-03",
+  "as_of": "2026-12-03 16:00 ET",
   "high52": 5.91,
   "low52": 2.67,
   "closes": [
-   [
-    "2026-11-03",
-    4.55
-   ],
    [
     "2026-11-04",
     4.97
@@ -4577,11 +4573,15 @@
    [
     "2026-12-02",
     4.93
+   ],
+   [
+    "2026-12-03",
+    4.84
    ]
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/PRME",
-  "fetched_at": "2026-12-03 06:02 CET"
+  "fetched_at": "2026-12-04 06:57 CET"
  },
  "DTIL": {
   "symbol": "DTIL",
@@ -4589,19 +4589,15 @@
   "currency": "USD",
   "exchange": "NasdaqCM",
   "type": "EQUITY",
-  "last": 8.61,
-  "prev_close": 8.49,
-  "change": 0.12,
-  "change_pct": 1.41,
-  "session_date": "2026-12-02",
-  "as_of": "2026-12-02 16:00 ET",
+  "last": 8.17,
+  "prev_close": 8.61,
+  "change": -0.44,
+  "change_pct": -5.11,
+  "session_date": "2026-12-03",
+  "as_of": "2026-12-03 16:00 ET",
   "high52": 11.29,
   "low52": 3.53,
   "closes": [
-   [
-    "2026-11-03",
-    6.97
-   ],
    [
     "2026-11-04",
     8.12
@@ -4681,11 +4677,15 @@
    [
     "2026-12-02",
     8.61
+   ],
+   [
+    "2026-12-03",
+    8.17
    ]
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/DTIL",
-  "fetched_at": "2026-12-03 06:02 CET"
+  "fetched_at": "2026-12-04 06:57 CET"
  },
  "CRBU": {
   "symbol": "CRBU",
@@ -4693,19 +4693,15 @@
   "currency": "USD",
   "exchange": "NasdaqGS",
   "type": "EQUITY",
-  "last": 0.344,
-  "prev_close": 0.341,
-  "change": 0.003,
-  "change_pct": 0.88,
-  "session_date": "2026-12-02",
-  "as_of": "2026-12-02 16:00 ET",
+  "last": 0.334,
+  "prev_close": 0.344,
+  "change": -0.01,
+  "change_pct": -2.91,
+  "session_date": "2026-12-03",
+  "as_of": "2026-12-03 16:00 ET",
   "high52": 2.49,
   "low52": 0.282,
   "closes": [
-   [
-    "2026-11-03",
-    0.459
-   ],
    [
     "2026-11-04",
     0.444
@@ -4785,11 +4781,15 @@
    [
     "2026-12-02",
     0.344
+   ],
+   [
+    "2026-12-03",
+    0.334
    ]
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/CRBU",
-  "fetched_at": "2026-12-03 06:02 CET"
+  "fetched_at": "2026-12-04 06:57 CET"
  },
  "ALLO": {
   "symbol": "ALLO",
@@ -4797,19 +4797,15 @@
   "currency": "USD",
   "exchange": "NasdaqGS",
   "type": "EQUITY",
-  "last": 0.75,
-  "prev_close": 0.72,
-  "change": 0.03,
-  "change_pct": 4.17,
-  "session_date": "2026-12-02",
-  "as_of": "2026-12-02 16:00 ET",
+  "last": 0.71,
+  "prev_close": 0.75,
+  "change": -0.04,
+  "change_pct": -5.33,
+  "session_date": "2026-12-03",
+  "as_of": "2026-12-03 16:00 ET",
   "high52": 4.46,
   "low52": 0.61,
   "closes": [
-   [
-    "2026-11-03",
-    1.12
-   ],
    [
     "2026-11-04",
     1.19
@@ -4889,11 +4885,15 @@
    [
     "2026-12-02",
     0.75
+   ],
+   [
+    "2026-12-03",
+    0.71
    ]
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/ALLO",
-  "fetched_at": "2026-12-03 06:02 CET"
+  "fetched_at": "2026-12-04 06:57 CET"
  },
  "FATE": {
   "symbol": "FATE",
@@ -4901,19 +4901,15 @@
   "currency": "USD",
   "exchange": "NasdaqGM",
   "type": "EQUITY",
-  "last": 1.07,
-  "prev_close": 1.08,
-  "change": -0.01,
-  "change_pct": -0.93,
-  "session_date": "2026-12-02",
-  "as_of": "2026-12-02 16:00 ET",
+  "last": 1.0,
+  "prev_close": 1.07,
+  "change": -0.07,
+  "change_pct": -6.54,
+  "session_date": "2026-12-03",
+  "as_of": "2026-12-03 16:00 ET",
   "high52": 3.23,
   "low52": 0.9,
   "closes": [
-   [
-    "2026-11-03",
-    2.04
-   ],
    [
     "2026-11-04",
     2.09
@@ -4993,11 +4989,15 @@
    [
     "2026-12-02",
     1.07
+   ],
+   [
+    "2026-12-03",
+    1.0
    ]
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/FATE",
-  "fetched_at": "2026-12-03 06:02 CET"
+  "fetched_at": "2026-12-04 06:57 CET"
  },
  "CABA": {
   "symbol": "CABA",
@@ -5005,19 +5005,15 @@
   "currency": "USD",
   "exchange": "NasdaqGS",
   "type": "EQUITY",
-  "last": 1.18,
-  "prev_close": 1.16,
-  "change": 0.02,
-  "change_pct": 1.72,
-  "session_date": "2026-12-02",
-  "as_of": "2026-12-02 16:00 ET",
+  "last": 1.15,
+  "prev_close": 1.18,
+  "change": -0.03,
+  "change_pct": -2.54,
+  "session_date": "2026-12-03",
+  "as_of": "2026-12-03 16:00 ET",
   "high52": 4.23,
   "low52": 0.93,
   "closes": [
-   [
-    "2026-11-03",
-    1.42
-   ],
    [
     "2026-11-04",
     1.42
@@ -5097,11 +5093,15 @@
    [
     "2026-12-02",
     1.18
+   ],
+   [
+    "2026-12-03",
+    1.15
    ]
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/CABA",
-  "fetched_at": "2026-12-03 06:02 CET"
+  "fetched_at": "2026-12-04 06:57 CET"
  },
  "NKTX": {
   "symbol": "NKTX",
@@ -5109,19 +5109,15 @@
   "currency": "USD",
   "exchange": "NasdaqGS",
   "type": "EQUITY",
-  "last": 1.35,
-  "prev_close": 1.27,
-  "change": 0.08,
-  "change_pct": 6.3,
-  "session_date": "2026-12-02",
-  "as_of": "2026-12-02 16:00 ET",
+  "last": 1.4,
+  "prev_close": 1.35,
+  "change": 0.05,
+  "change_pct": 3.7,
+  "session_date": "2026-12-03",
+  "as_of": "2026-12-03 16:00 ET",
   "high52": 3.72,
   "low52": 1.04,
   "closes": [
-   [
-    "2026-11-03",
-    1.53
-   ],
    [
     "2026-11-04",
     1.73
@@ -5201,11 +5197,15 @@
    [
     "2026-12-02",
     1.35
+   ],
+   [
+    "2026-12-03",
+    1.4
    ]
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/NKTX",
-  "fetched_at": "2026-12-03 06:02 CET"
+  "fetched_at": "2026-12-04 06:57 CET"
  },
  "TEM": {
   "symbol": "TEM",
@@ -5213,19 +5213,15 @@
   "currency": "USD",
   "exchange": "NasdaqGS",
   "type": "EQUITY",
-  "last": 63.14,
-  "prev_close": 61.83,
-  "change": 1.31,
-  "change_pct": 2.12,
-  "session_date": "2026-12-02",
-  "as_of": "2026-12-02 16:00 ET",
+  "last": 64.11,
+  "prev_close": 63.14,
+  "change": 0.97,
+  "change_pct": 1.54,
+  "session_date": "2026-12-03",
+  "as_of": "2026-12-03 16:00 ET",
   "high52": 89.09,
   "low52": 40.77,
   "closes": [
-   [
-    "2026-11-03",
-    77.8
-   ],
    [
     "2026-11-04",
     75.61
@@ -5305,11 +5301,15 @@
    [
     "2026-12-02",
     63.14
+   ],
+   [
+    "2026-12-03",
+    64.11
    ]
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/TEM",
-  "fetched_at": "2026-12-03 06:02 CET"
+  "fetched_at": "2026-12-04 06:57 CET"
  },
  "TXG": {
   "symbol": "TXG",
@@ -5317,19 +5317,15 @@
   "currency": "USD",
   "exchange": "NasdaqGS",
   "type": "EQUITY",
-  "last": 62.12,
-  "prev_close": 56.72,
-  "change": 5.4,
-  "change_pct": 9.52,
-  "session_date": "2026-12-02",
-  "as_of": "2026-12-02 16:00 ET",
+  "last": 59.69,
+  "prev_close": 62.12,
+  "change": -2.43,
+  "change_pct": -3.91,
+  "session_date": "2026-12-03",
+  "as_of": "2026-12-03 16:00 ET",
   "high52": 102.81,
   "low52": 15.18,
   "closes": [
-   [
-    "2026-11-03",
-    65.29
-   ],
    [
     "2026-11-04",
     67.52
@@ -5409,11 +5405,15 @@
    [
     "2026-12-02",
     62.12
+   ],
+   [
+    "2026-12-03",
+    59.69
    ]
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/TXG",
-  "fetched_at": "2026-12-03 06:02 CET"
+  "fetched_at": "2026-12-04 06:57 CET"
  },
  "GH": {
   "symbol": "GH",
@@ -5421,19 +5421,15 @@
   "currency": "USD",
   "exchange": "NasdaqGS",
   "type": "EQUITY",
-  "last": 170.42,
-  "prev_close": 160.14,
-  "change": 10.28,
-  "change_pct": 6.42,
-  "session_date": "2026-12-02",
-  "as_of": "2026-12-02 16:00 ET",
+  "last": 167.09,
+  "prev_close": 170.42,
+  "change": -3.33,
+  "change_pct": -1.95,
+  "session_date": "2026-12-03",
+  "as_of": "2026-12-03 16:00 ET",
   "high52": 191.05,
   "low52": 74.55,
   "closes": [
-   [
-    "2026-11-03",
-    175.0
-   ],
    [
     "2026-11-04",
     168.58
@@ -5513,11 +5509,15 @@
    [
     "2026-12-02",
     170.42
+   ],
+   [
+    "2026-12-03",
+    167.09
    ]
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/GH",
-  "fetched_at": "2026-12-03 06:02 CET"
+  "fetched_at": "2026-12-04 06:57 CET"
  },
  "NTRA": {
   "symbol": "NTRA",
@@ -5525,19 +5525,15 @@
   "currency": "USD",
   "exchange": "NasdaqGS",
   "type": "EQUITY",
-  "last": 324.48,
-  "prev_close": 320.0,
-  "change": 4.48,
-  "change_pct": 1.4,
-  "session_date": "2026-12-02",
-  "as_of": "2026-12-02 16:00 ET",
+  "last": 304.78,
+  "prev_close": 324.48,
+  "change": -19.7,
+  "change_pct": -6.07,
+  "session_date": "2026-12-03",
+  "as_of": "2026-12-03 16:00 ET",
   "high52": 437.408,
   "low52": 181.0,
   "closes": [
-   [
-    "2026-11-03",
-    388.63
-   ],
    [
     "2026-11-04",
     391.03
@@ -5617,11 +5613,15 @@
    [
     "2026-12-02",
     324.48
+   ],
+   [
+    "2026-12-03",
+    304.78
    ]
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/NTRA",
-  "fetched_at": "2026-12-03 06:02 CET"
+  "fetched_at": "2026-12-04 06:57 CET"
  },
  "SEER": {
   "symbol": "SEER",
@@ -5629,19 +5629,15 @@
   "currency": "USD",
   "exchange": "NasdaqGS",
   "type": "EQUITY",
-  "last": 1.83,
+  "last": 1.84,
   "prev_close": 1.83,
-  "change": 0.0,
-  "change_pct": 0.0,
-  "session_date": "2026-12-02",
-  "as_of": "2026-12-02 16:00 ET",
+  "change": 0.01,
+  "change_pct": 0.55,
+  "session_date": "2026-12-03",
+  "as_of": "2026-12-03 16:00 ET",
   "high52": 2.375,
   "low52": 1.33,
   "closes": [
-   [
-    "2026-11-03",
-    1.73
-   ],
    [
     "2026-11-04",
     1.7
@@ -5721,11 +5717,15 @@
    [
     "2026-12-02",
     1.83
+   ],
+   [
+    "2026-12-03",
+    1.84
    ]
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/SEER",
-  "fetched_at": "2026-12-03 06:02 CET"
+  "fetched_at": "2026-12-04 06:57 CET"
  },
  "LAB": {
   "symbol": "LAB",
@@ -5733,19 +5733,15 @@
   "currency": "USD",
   "exchange": "NasdaqGS",
   "type": "EQUITY",
-  "last": 20.07,
-  "prev_close": 22.11,
-  "change": -2.04,
-  "change_pct": -9.23,
-  "session_date": "2026-12-02",
-  "as_of": "2026-12-02 16:00 ET",
+  "last": 19.9,
+  "prev_close": 20.07,
+  "change": -0.17,
+  "change_pct": -0.85,
+  "session_date": "2026-12-03",
+  "as_of": "2026-12-03 16:00 ET",
   "high52": 60.2,
   "low52": 13.65,
   "closes": [
-   [
-    "2026-11-03",
-    21.35
-   ],
    [
     "2026-11-04",
     21.7
@@ -5825,11 +5821,15 @@
    [
     "2026-12-02",
     20.07
+   ],
+   [
+    "2026-12-03",
+    19.9
    ]
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/LAB",
-  "fetched_at": "2026-12-03 06:02 CET"
+  "fetched_at": "2026-12-04 06:57 CET"
  },
  "QSI": {
   "symbol": "QSI",
@@ -5837,19 +5837,15 @@
   "currency": "USD",
   "exchange": "NasdaqGM",
   "type": "EQUITY",
-  "last": 1.06,
-  "prev_close": 1.02,
-  "change": 0.04,
-  "change_pct": 3.92,
-  "session_date": "2026-12-02",
-  "as_of": "2026-12-02 16:00 ET",
+  "last": 1.15,
+  "prev_close": 1.06,
+  "change": 0.09,
+  "change_pct": 8.49,
+  "session_date": "2026-12-03",
+  "as_of": "2026-12-03 16:00 ET",
   "high52": 1.81,
   "low52": 0.69,
   "closes": [
-   [
-    "2026-11-03",
-    1.3
-   ],
    [
     "2026-11-04",
     1.29
@@ -5929,11 +5925,15 @@
    [
     "2026-12-02",
     1.06
+   ],
+   [
+    "2026-12-03",
+    1.15
    ]
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/QSI",
-  "fetched_at": "2026-12-03 06:02 CET"
+  "fetched_at": "2026-12-04 06:57 CET"
  },
  "CDNA": {
   "symbol": "CDNA",
@@ -5941,19 +5941,15 @@
   "currency": "USD",
   "exchange": "NasdaqGM",
   "type": "EQUITY",
-  "last": 87.01,
-  "prev_close": 79.05,
-  "change": 7.96,
-  "change_pct": 10.07,
-  "session_date": "2026-12-02",
-  "as_of": "2026-12-02 16:00 ET",
+  "last": 84.71,
+  "prev_close": 87.01,
+  "change": -2.3,
+  "change_pct": -2.64,
+  "session_date": "2026-12-03",
+  "as_of": "2026-12-03 16:00 ET",
   "high52": 90.87,
   "low52": 15.56,
   "closes": [
-   [
-    "2026-11-03",
-    88.47
-   ],
    [
     "2026-11-04",
     85.86
@@ -6033,11 +6029,15 @@
    [
     "2026-12-02",
     87.01
+   ],
+   [
+    "2026-12-03",
+    84.71
    ]
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/CDNA",
-  "fetched_at": "2026-12-03 06:02 CET"
+  "fetched_at": "2026-12-04 06:57 CET"
  },
  "BNGO": {
   "symbol": "BNGO",
@@ -6045,19 +6045,15 @@
   "currency": "USD",
   "exchange": "NasdaqCM",
   "type": "EQUITY",
-  "last": 1.1,
-  "prev_close": 0.87,
-  "change": 0.23,
-  "change_pct": 26.44,
-  "session_date": "2026-12-02",
-  "as_of": "2026-12-02 16:00 ET",
+  "last": 1.01,
+  "prev_close": 1.1,
+  "change": -0.09,
+  "change_pct": -8.18,
+  "session_date": "2026-12-03",
+  "as_of": "2026-12-03 16:00 ET",
   "high52": 2.23,
   "low52": 0.78,
   "closes": [
-   [
-    "2026-11-03",
-    1.2
-   ],
    [
     "2026-11-04",
     1.19
@@ -6137,11 +6133,15 @@
    [
     "2026-12-02",
     1.1
+   ],
+   [
+    "2026-12-03",
+    1.01
    ]
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/BNGO",
-  "fetched_at": "2026-12-03 06:02 CET"
+  "fetched_at": "2026-12-04 06:57 CET"
  },
  "MXCT": {
   "symbol": "MXCT",
@@ -6149,19 +6149,15 @@
   "currency": "USD",
   "exchange": "NasdaqGS",
   "type": "EQUITY",
-  "last": 1.44,
+  "last": 1.49,
   "prev_close": 1.44,
-  "change": 0.0,
-  "change_pct": 0.0,
-  "session_date": "2026-12-02",
-  "as_of": "2026-12-02 16:00 ET",
+  "change": 0.05,
+  "change_pct": 3.47,
+  "session_date": "2026-12-03",
+  "as_of": "2026-12-03 16:00 ET",
   "high52": 1.76,
   "low52": 0.643,
   "closes": [
-   [
-    "2026-11-03",
-    1.46
-   ],
    [
     "2026-11-04",
     1.39
@@ -6241,11 +6237,15 @@
    [
     "2026-12-02",
     1.44
+   ],
+   [
+    "2026-12-03",
+    1.49
    ]
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/MXCT",
-  "fetched_at": "2026-12-03 06:02 CET"
+  "fetched_at": "2026-12-04 06:57 CET"
  },
  "ADPT": {
   "symbol": "ADPT",
@@ -6253,19 +6253,15 @@
   "currency": "USD",
   "exchange": "NasdaqGS",
   "type": "EQUITY",
-  "last": 31.375,
-  "prev_close": 29.96,
-  "change": 1.415,
-  "change_pct": 4.72,
-  "session_date": "2026-12-02",
-  "as_of": "2026-12-02 16:00 ET",
+  "last": 31.16,
+  "prev_close": 31.375,
+  "change": -0.215,
+  "change_pct": -0.69,
+  "session_date": "2026-12-03",
+  "as_of": "2026-12-03 16:00 ET",
   "high52": 32.21,
   "low52": 12.0,
   "closes": [
-   [
-    "2026-11-03",
-    25.8
-   ],
    [
     "2026-11-04",
     26.71
@@ -6345,11 +6341,15 @@
    [
     "2026-12-02",
     31.375
+   ],
+   [
+    "2026-12-03",
+    31.16
    ]
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/ADPT",
-  "fetched_at": "2026-12-03 06:02 CET"
+  "fetched_at": "2026-12-04 06:57 CET"
  },
  "PRCT": {
   "symbol": "PRCT",
@@ -6357,19 +6357,15 @@
   "currency": "USD",
   "exchange": "NasdaqGM",
   "type": "EQUITY",
-  "last": 26.55,
-  "prev_close": 25.0,
-  "change": 1.55,
-  "change_pct": 6.2,
-  "session_date": "2026-12-02",
-  "as_of": "2026-12-02 16:00 ET",
+  "last": 28.92,
+  "prev_close": 26.55,
+  "change": 2.37,
+  "change_pct": 8.93,
+  "session_date": "2026-12-03",
+  "as_of": "2026-12-03 16:00 ET",
   "high52": 38.11,
   "low52": 16.665,
   "closes": [
-   [
-    "2026-11-03",
-    20.17
-   ],
    [
     "2026-11-04",
     21.66
@@ -6449,11 +6445,15 @@
    [
     "2026-12-02",
     26.55
+   ],
+   [
+    "2026-12-03",
+    28.92
    ]
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/PRCT",
-  "fetched_at": "2026-12-03 06:02 CET"
+  "fetched_at": "2026-12-04 06:57 CET"
  },
  "TMDX": {
   "symbol": "TMDX",
@@ -6461,19 +6461,15 @@
   "currency": "USD",
   "exchange": "NasdaqGM",
   "type": "EQUITY",
-  "last": 96.41,
-  "prev_close": 96.66,
-  "change": -0.25,
-  "change_pct": -0.26,
-  "session_date": "2026-12-02",
-  "as_of": "2026-12-02 16:00 ET",
+  "last": 95.77,
+  "prev_close": 96.41,
+  "change": -0.64,
+  "change_pct": -0.66,
+  "session_date": "2026-12-03",
+  "as_of": "2026-12-03 16:00 ET",
   "high52": 151.85,
   "low52": 60.105,
   "closes": [
-   [
-    "2026-11-03",
-    67.34
-   ],
    [
     "2026-11-04",
     72.755
@@ -6553,11 +6549,15 @@
    [
     "2026-12-02",
     96.41
+   ],
+   [
+    "2026-12-03",
+    95.77
    ]
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/TMDX",
-  "fetched_at": "2026-12-03 06:02 CET"
+  "fetched_at": "2026-12-04 06:57 CET"
  },
  "LUNG": {
   "symbol": "LUNG",
@@ -6565,19 +6565,15 @@
   "currency": "USD",
   "exchange": "NasdaqGS",
   "type": "EQUITY",
-  "last": 2.68,
-  "prev_close": 2.72,
-  "change": -0.04,
-  "change_pct": -1.47,
-  "session_date": "2026-12-02",
-  "as_of": "2026-12-02 16:00 ET",
+  "last": 2.6,
+  "prev_close": 2.68,
+  "change": -0.08,
+  "change_pct": -2.99,
+  "session_date": "2026-12-03",
+  "as_of": "2026-12-03 16:00 ET",
   "high52": 3.25,
   "low52": 1.13,
   "closes": [
-   [
-    "2026-11-03",
-    2.72
-   ],
    [
     "2026-11-04",
     2.83
@@ -6657,11 +6653,15 @@
    [
     "2026-12-02",
     2.68
+   ],
+   [
+    "2026-12-03",
+    2.6
    ]
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/LUNG",
-  "fetched_at": "2026-12-03 06:02 CET"
+  "fetched_at": "2026-12-04 06:57 CET"
  },
  "LASR": {
   "symbol": "LASR",
@@ -6669,19 +6669,15 @@
   "currency": "USD",
   "exchange": "NasdaqGS",
   "type": "EQUITY",
-  "last": 40.49,
-  "prev_close": 40.98,
-  "change": -0.49,
-  "change_pct": -1.2,
-  "session_date": "2026-12-02",
-  "as_of": "2026-12-02 16:00 ET",
+  "last": 42.93,
+  "prev_close": 40.49,
+  "change": 2.44,
+  "change_pct": 6.03,
+  "session_date": "2026-12-03",
+  "as_of": "2026-12-03 16:00 ET",
   "high52": 86.95,
   "low52": 28.695,
   "closes": [
-   [
-    "2026-11-03",
-    36.51
-   ],
    [
     "2026-11-04",
     32.99
@@ -6761,11 +6757,15 @@
    [
     "2026-12-02",
     40.49
+   ],
+   [
+    "2026-12-03",
+    42.93
    ]
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/LASR",
-  "fetched_at": "2026-12-03 06:02 CET"
+  "fetched_at": "2026-12-04 06:57 CET"
  },
  "AEHR": {
   "symbol": "AEHR",
@@ -6773,19 +6773,15 @@
   "currency": "USD",
   "exchange": "NasdaqCM",
   "type": "EQUITY",
-  "last": 53.83,
-  "prev_close": 54.02,
-  "change": -0.19,
-  "change_pct": -0.35,
-  "session_date": "2026-12-02",
-  "as_of": "2026-12-02 16:00 ET",
+  "last": 57.18,
+  "prev_close": 53.83,
+  "change": 3.35,
+  "change_pct": 6.22,
+  "session_date": "2026-12-03",
+  "as_of": "2026-12-03 16:00 ET",
   "high52": 147.4,
   "low52": 19.9,
   "closes": [
-   [
-    "2026-11-03",
-    65.11
-   ],
    [
     "2026-11-04",
     60.84
@@ -6865,11 +6861,15 @@
    [
     "2026-12-02",
     53.83
+   ],
+   [
+    "2026-12-03",
+    57.18
    ]
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/AEHR",
-  "fetched_at": "2026-12-03 06:02 CET"
+  "fetched_at": "2026-12-04 06:57 CET"
  },
  "NVTS": {
   "symbol": "NVTS",
@@ -6877,19 +6877,15 @@
   "currency": "USD",
   "exchange": "NasdaqGM",
   "type": "EQUITY",
-  "last": 8.25,
-  "prev_close": 8.34,
-  "change": -0.09,
-  "change_pct": -1.08,
-  "session_date": "2026-12-02",
-  "as_of": "2026-12-02 16:00 ET",
+  "last": 8.74,
+  "prev_close": 8.25,
+  "change": 0.49,
+  "change_pct": 5.94,
+  "session_date": "2026-12-03",
+  "as_of": "2026-12-03 16:00 ET",
   "high52": 34.17,
   "low52": 5.83,
   "closes": [
-   [
-    "2026-11-03",
-    8.56
-   ],
    [
     "2026-11-04",
     9.33
@@ -6969,11 +6965,15 @@
    [
     "2026-12-02",
     8.25
+   ],
+   [
+    "2026-12-03",
+    8.74
    ]
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/NVTS",
-  "fetched_at": "2026-12-03 06:02 CET"
+  "fetched_at": "2026-12-04 06:57 CET"
  },
  "LWLG": {
   "symbol": "LWLG",
@@ -6981,19 +6981,15 @@
   "currency": "USD",
   "exchange": "NasdaqCM",
   "type": "EQUITY",
-  "last": 3.43,
-  "prev_close": 3.35,
-  "change": 0.08,
-  "change_pct": 2.39,
-  "session_date": "2026-12-02",
-  "as_of": "2026-12-02 16:00 ET",
+  "last": 3.55,
+  "prev_close": 3.43,
+  "change": 0.12,
+  "change_pct": 3.5,
+  "session_date": "2026-12-03",
+  "as_of": "2026-12-03 16:00 ET",
   "high52": 18.71,
   "low52": 2.41,
   "closes": [
-   [
-    "2026-11-03",
-    4.68
-   ],
    [
     "2026-11-04",
     4.3
@@ -7073,11 +7069,15 @@
    [
     "2026-12-02",
     3.43
+   ],
+   [
+    "2026-12-03",
+    3.55
    ]
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/LWLG",
-  "fetched_at": "2026-12-03 06:02 CET"
+  "fetched_at": "2026-12-04 06:57 CET"
  },
  "AAOI": {
   "symbol": "AAOI",
@@ -7085,19 +7085,15 @@
   "currency": "USD",
   "exchange": "NasdaqGM",
   "type": "EQUITY",
-  "last": 43.0,
-  "prev_close": 43.8,
-  "change": -0.8,
-  "change_pct": -1.83,
-  "session_date": "2026-12-02",
-  "as_of": "2026-12-02 16:00 ET",
+  "last": 43.73,
+  "prev_close": 43.0,
+  "change": 0.73,
+  "change_pct": 1.7,
+  "session_date": "2026-12-03",
+  "as_of": "2026-12-03 16:00 ET",
   "high52": 233.67,
   "low52": 24.83,
   "closes": [
-   [
-    "2026-11-03",
-    63.97
-   ],
    [
     "2026-11-04",
     59.27
@@ -7177,11 +7173,15 @@
    [
     "2026-12-02",
     43.0
+   ],
+   [
+    "2026-12-03",
+    43.73
    ]
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/AAOI",
-  "fetched_at": "2026-12-03 06:02 CET"
+  "fetched_at": "2026-12-04 06:57 CET"
  },
  "INDI": {
   "symbol": "INDI",
@@ -7189,19 +7189,15 @@
   "currency": "USD",
   "exchange": "NasdaqCM",
   "type": "EQUITY",
-  "last": 1.88,
-  "prev_close": 1.83,
-  "change": 0.05,
-  "change_pct": 2.73,
-  "session_date": "2026-12-02",
-  "as_of": "2026-12-02 16:00 ET",
+  "last": 1.86,
+  "prev_close": 1.88,
+  "change": -0.02,
+  "change_pct": -1.06,
+  "session_date": "2026-12-03",
+  "as_of": "2026-12-03 16:00 ET",
   "high52": 5.485,
   "low52": 1.34,
   "closes": [
-   [
-    "2026-11-03",
-    1.5
-   ],
    [
     "2026-11-04",
     1.59
@@ -7281,11 +7277,15 @@
    [
     "2026-12-02",
     1.88
+   ],
+   [
+    "2026-12-03",
+    1.86
    ]
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/INDI",
-  "fetched_at": "2026-12-03 06:02 CET"
+  "fetched_at": "2026-12-04 06:57 CET"
  },
  "AXTI": {
   "symbol": "AXTI",
@@ -7293,19 +7293,15 @@
   "currency": "USD",
   "exchange": "NasdaqGS",
   "type": "EQUITY",
-  "last": 38.48,
-  "prev_close": 40.03,
-  "change": -1.55,
-  "change_pct": -3.87,
-  "session_date": "2026-12-02",
-  "as_of": "2026-12-02 16:00 ET",
+  "last": 41.37,
+  "prev_close": 38.48,
+  "change": 2.89,
+  "change_pct": 7.51,
+  "session_date": "2026-12-03",
+  "as_of": "2026-12-03 16:00 ET",
   "high52": 143.16,
-  "low52": 10.6,
+  "low52": 11.45,
   "closes": [
-   [
-    "2026-11-03",
-    51.33
-   ],
    [
     "2026-11-04",
     47.54
@@ -7385,11 +7381,15 @@
    [
     "2026-12-02",
     38.48
+   ],
+   [
+    "2026-12-03",
+    41.37
    ]
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/AXTI",
-  "fetched_at": "2026-12-03 06:02 CET"
+  "fetched_at": "2026-12-04 06:57 CET"
  },
  "QS": {
   "symbol": "QS",
@@ -7397,19 +7397,15 @@
   "currency": "USD",
   "exchange": "NasdaqGS",
   "type": "EQUITY",
-  "last": 3.18,
-  "prev_close": 3.17,
-  "change": 0.01,
-  "change_pct": 0.32,
-  "session_date": "2026-12-02",
-  "as_of": "2026-12-02 16:00 ET",
+  "last": 3.47,
+  "prev_close": 3.18,
+  "change": 0.29,
+  "change_pct": 9.12,
+  "session_date": "2026-12-03",
+  "as_of": "2026-12-03 16:00 ET",
   "high52": 13.1,
   "low52": 2.62,
   "closes": [
-   [
-    "2026-11-03",
-    4.12
-   ],
    [
     "2026-11-04",
     4.43
@@ -7489,11 +7485,15 @@
    [
     "2026-12-02",
     3.18
+   ],
+   [
+    "2026-12-03",
+    3.47
    ]
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/QS",
-  "fetched_at": "2026-12-03 06:02 CET"
+  "fetched_at": "2026-12-04 06:57 CET"
  },
  "ENVX": {
   "symbol": "ENVX",
@@ -7501,19 +7501,15 @@
   "currency": "USD",
   "exchange": "NasdaqGS",
   "type": "EQUITY",
-  "last": 1.28,
-  "prev_close": 1.2,
-  "change": 0.08,
-  "change_pct": 6.67,
-  "session_date": "2026-12-02",
-  "as_of": "2026-12-02 16:00 ET",
+  "last": 1.2,
+  "prev_close": 1.28,
+  "change": -0.08,
+  "change_pct": -6.25,
+  "session_date": "2026-12-03",
+  "as_of": "2026-12-03 16:00 ET",
   "high52": 9.19,
   "low52": 0.98,
   "closes": [
-   [
-    "2026-11-03",
-    2.94
-   ],
    [
     "2026-11-04",
     2.79
@@ -7593,11 +7589,15 @@
    [
     "2026-12-02",
     1.28
+   ],
+   [
+    "2026-12-03",
+    1.2
    ]
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/ENVX",
-  "fetched_at": "2026-12-03 06:02 CET"
+  "fetched_at": "2026-12-04 06:57 CET"
  },
  "EOSE": {
   "symbol": "EOSE",
@@ -7605,19 +7605,15 @@
   "currency": "USD",
   "exchange": "NasdaqCM",
   "type": "EQUITY",
-  "last": 1.75,
-  "prev_close": 1.79,
-  "change": -0.04,
-  "change_pct": -2.23,
-  "session_date": "2026-12-02",
-  "as_of": "2026-12-02 16:00 ET",
+  "last": 1.83,
+  "prev_close": 1.75,
+  "change": 0.08,
+  "change_pct": 4.57,
+  "session_date": "2026-12-03",
+  "as_of": "2026-12-03 16:00 ET",
   "high52": 18.74,
   "low52": 1.11,
   "closes": [
-   [
-    "2026-11-03",
-    1.9
-   ],
    [
     "2026-11-04",
     2.14
@@ -7697,11 +7693,15 @@
    [
     "2026-12-02",
     1.75
+   ],
+   [
+    "2026-12-03",
+    1.83
    ]
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/EOSE",
-  "fetched_at": "2026-12-03 06:02 CET"
+  "fetched_at": "2026-12-04 06:57 CET"
  },
  "SLDP": {
   "symbol": "SLDP",
@@ -7709,19 +7709,15 @@
   "currency": "USD",
   "exchange": "NasdaqGS",
   "type": "EQUITY",
-  "last": 1.685,
-  "prev_close": 1.59,
-  "change": 0.095,
-  "change_pct": 5.97,
-  "session_date": "2026-12-02",
-  "as_of": "2026-12-02 16:00 ET",
+  "last": 1.87,
+  "prev_close": 1.685,
+  "change": 0.185,
+  "change_pct": 10.98,
+  "session_date": "2026-12-03",
+  "as_of": "2026-12-03 16:00 ET",
   "high52": 6.03,
   "low52": 1.27,
   "closes": [
-   [
-    "2026-11-03",
-    2.03
-   ],
    [
     "2026-11-04",
     2.25
@@ -7801,11 +7797,15 @@
    [
     "2026-12-02",
     1.685
+   ],
+   [
+    "2026-12-03",
+    1.87
    ]
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/SLDP",
-  "fetched_at": "2026-12-03 06:02 CET"
+  "fetched_at": "2026-12-04 06:57 CET"
  },
  "AMPX": {
   "symbol": "AMPX",
@@ -7813,19 +7813,15 @@
   "currency": "USD",
   "exchange": "NYSE",
   "type": "EQUITY",
-  "last": 7.5,
-  "prev_close": 7.81,
-  "change": -0.31,
-  "change_pct": -3.97,
-  "session_date": "2026-12-02",
-  "as_of": "2026-12-02 16:00 ET",
+  "last": 7.68,
+  "prev_close": 7.5,
+  "change": 0.18,
+  "change_pct": 2.4,
+  "session_date": "2026-12-03",
+  "as_of": "2026-12-03 16:00 ET",
   "high52": 24.225,
   "low52": 5.151,
   "closes": [
-   [
-    "2026-11-03",
-    8.83
-   ],
    [
     "2026-11-04",
     8.47
@@ -7905,11 +7901,15 @@
    [
     "2026-12-02",
     7.5
+   ],
+   [
+    "2026-12-03",
+    7.68
    ]
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/AMPX",
-  "fetched_at": "2026-12-03 06:02 CET"
+  "fetched_at": "2026-12-04 06:57 CET"
  },
  "FCEL": {
   "symbol": "FCEL",
@@ -7917,19 +7917,15 @@
   "currency": "USD",
   "exchange": "NasdaqGM",
   "type": "EQUITY",
-  "last": 11.0,
-  "prev_close": 10.37,
-  "change": 0.63,
-  "change_pct": 6.08,
-  "session_date": "2026-12-02",
-  "as_of": "2026-12-02 16:00 ET",
+  "last": 11.12,
+  "prev_close": 11.0,
+  "change": 0.12,
+  "change_pct": 1.09,
+  "session_date": "2026-12-03",
+  "as_of": "2026-12-03 16:00 ET",
   "high52": 37.88,
   "low52": 6.18,
   "closes": [
-   [
-    "2026-11-03",
-    11.21
-   ],
    [
     "2026-11-04",
     10.54
@@ -8009,11 +8005,15 @@
    [
     "2026-12-02",
     11.0
+   ],
+   [
+    "2026-12-03",
+    11.12
    ]
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/FCEL",
-  "fetched_at": "2026-12-03 06:02 CET"
+  "fetched_at": "2026-12-04 06:57 CET"
  },
  "PLUG": {
   "symbol": "PLUG",
@@ -8021,19 +8021,15 @@
   "currency": "USD",
   "exchange": "NasdaqCM",
   "type": "EQUITY",
-  "last": 1.22,
-  "prev_close": 1.15,
-  "change": 0.07,
-  "change_pct": 6.09,
-  "session_date": "2026-12-02",
-  "as_of": "2026-12-02 16:00 ET",
+  "last": 1.24,
+  "prev_close": 1.22,
+  "change": 0.02,
+  "change_pct": 1.64,
+  "session_date": "2026-12-03",
+  "as_of": "2026-12-03 16:00 ET",
   "high52": 4.33,
   "low52": 0.83,
   "closes": [
-   [
-    "2026-11-03",
-    1.41
-   ],
    [
     "2026-11-04",
     1.46
@@ -8113,11 +8109,15 @@
    [
     "2026-12-02",
     1.22
+   ],
+   [
+    "2026-12-03",
+    1.24
    ]
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/PLUG",
-  "fetched_at": "2026-12-03 06:02 CET"
+  "fetched_at": "2026-12-04 06:57 CET"
  },
  "SOUN": {
   "symbol": "SOUN",
@@ -8125,19 +8125,15 @@
   "currency": "USD",
   "exchange": "NasdaqGM",
   "type": "EQUITY",
-  "last": 3.18,
-  "prev_close": 3.06,
-  "change": 0.12,
-  "change_pct": 3.92,
-  "session_date": "2026-12-02",
-  "as_of": "2026-12-02 16:00 ET",
+  "last": 3.26,
+  "prev_close": 3.18,
+  "change": 0.08,
+  "change_pct": 2.52,
+  "session_date": "2026-12-03",
+  "as_of": "2026-12-03 16:00 ET",
   "high52": 13.12,
   "low52": 2.38,
   "closes": [
-   [
-    "2026-11-03",
-    4.12
-   ],
    [
     "2026-11-04",
     4.32
@@ -8217,11 +8213,15 @@
    [
     "2026-12-02",
     3.18
+   ],
+   [
+    "2026-12-03",
+    3.26
    ]
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/SOUN",
-  "fetched_at": "2026-12-03 06:02 CET"
+  "fetched_at": "2026-12-04 06:57 CET"
  },
  "BBAI": {
   "symbol": "BBAI",
@@ -8229,19 +8229,15 @@
   "currency": "USD",
   "exchange": "NYSE",
   "type": "EQUITY",
-  "last": 2.06,
-  "prev_close": 2.05,
-  "change": 0.01,
-  "change_pct": 0.49,
-  "session_date": "2026-12-02",
-  "as_of": "2026-12-02 16:00 ET",
+  "last": 2.03,
+  "prev_close": 2.06,
+  "change": -0.03,
+  "change_pct": -1.46,
+  "session_date": "2026-12-03",
+  "as_of": "2026-12-03 16:00 ET",
   "high52": 7.18,
   "low52": 1.43,
   "closes": [
-   [
-    "2026-11-03",
-    2.53
-   ],
    [
     "2026-11-04",
     2.56
@@ -8321,11 +8317,15 @@
    [
     "2026-12-02",
     2.06
+   ],
+   [
+    "2026-12-03",
+    2.03
    ]
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/BBAI",
-  "fetched_at": "2026-12-03 06:02 CET"
+  "fetched_at": "2026-12-04 06:57 CET"
  },
  "APLD": {
   "symbol": "APLD",
@@ -8333,19 +8333,15 @@
   "currency": "USD",
   "exchange": "NasdaqGS",
   "type": "EQUITY",
-  "last": 15.69,
-  "prev_close": 15.29,
-  "change": 0.4,
-  "change_pct": 2.62,
-  "session_date": "2026-12-02",
-  "as_of": "2026-12-02 16:00 ET",
+  "last": 16.17,
+  "prev_close": 15.69,
+  "change": 0.48,
+  "change_pct": 3.06,
+  "session_date": "2026-12-03",
+  "as_of": "2026-12-03 16:00 ET",
   "high52": 50.725,
   "low52": 10.78,
   "closes": [
-   [
-    "2026-11-03",
-    17.81
-   ],
    [
     "2026-11-04",
     16.61
@@ -8425,11 +8421,15 @@
    [
     "2026-12-02",
     15.69
+   ],
+   [
+    "2026-12-03",
+    16.17
    ]
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/APLD",
-  "fetched_at": "2026-12-03 06:02 CET"
+  "fetched_at": "2026-12-04 06:57 CET"
  },
  "CIFR": {
   "symbol": "CIFR",
@@ -8437,19 +8437,15 @@
   "currency": "USD",
   "exchange": "NasdaqGS",
   "type": "EQUITY",
-  "last": 7.04,
-  "prev_close": 6.87,
-  "change": 0.17,
-  "change_pct": 2.47,
-  "session_date": "2026-12-02",
-  "as_of": "2026-12-02 16:00 ET",
+  "last": 7.39,
+  "prev_close": 7.04,
+  "change": 0.35,
+  "change_pct": 4.97,
+  "session_date": "2026-12-03",
+  "as_of": "2026-12-03 16:00 ET",
   "high52": 30.14,
   "low52": 4.89,
   "closes": [
-   [
-    "2026-11-03",
-    8.12
-   ],
    [
     "2026-11-04",
     6.5
@@ -8529,11 +8525,15 @@
    [
     "2026-12-02",
     7.04
+   ],
+   [
+    "2026-12-03",
+    7.39
    ]
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/CIFR",
-  "fetched_at": "2026-12-03 06:02 CET"
+  "fetched_at": "2026-12-04 06:57 CET"
  },
  "WULF": {
   "symbol": "WULF",
@@ -8541,19 +8541,15 @@
   "currency": "USD",
   "exchange": "NasdaqCM",
   "type": "EQUITY",
-  "last": 13.06,
-  "prev_close": 12.75,
-  "change": 0.31,
-  "change_pct": 2.43,
-  "session_date": "2026-12-02",
-  "as_of": "2026-12-02 16:00 ET",
+  "last": 12.9,
+  "prev_close": 13.06,
+  "change": -0.16,
+  "change_pct": -1.23,
+  "session_date": "2026-12-03",
+  "as_of": "2026-12-03 16:00 ET",
   "high52": 29.84,
   "low52": 9.05,
   "closes": [
-   [
-    "2026-11-03",
-    12.53
-   ],
    [
     "2026-11-04",
     11.7
@@ -8633,10 +8629,14 @@
    [
     "2026-12-02",
     13.06
+   ],
+   [
+    "2026-12-03",
+    12.9
    ]
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/WULF",
-  "fetched_at": "2026-12-03 06:02 CET"
+  "fetched_at": "2026-12-04 06:57 CET"
  }
 }
