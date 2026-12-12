@@ -101,7 +101,7 @@
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/%5EGSPC",
-  "fetched_at": "2026-12-11 22:58 CET"
+  "fetched_at": "2026-12-12 21:45 CET"
  },
  "^IXIC": {
   "symbol": "^IXIC",
@@ -114,7 +114,7 @@
   "change": 253.6211,
   "change_pct": 1.09,
   "session_date": "2026-12-11",
-  "as_of": "2026-12-11 16:58 ET",
+  "as_of": "2026-12-11 17:15 ET",
   "high52": 27722.75,
   "low52": 20690.25,
   "closes": [
@@ -205,7 +205,7 @@
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/%5EIXIC",
-  "fetched_at": "2026-12-11 22:58 CET"
+  "fetched_at": "2026-12-12 21:45 CET"
  },
  "^DJI": {
   "symbol": "^DJI",
@@ -309,7 +309,7 @@
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/%5EDJI",
-  "fetched_at": "2026-12-11 22:58 CET"
+  "fetched_at": "2026-12-12 21:45 CET"
  },
  "^RUT": {
   "symbol": "^RUT",
@@ -317,9 +317,9 @@
   "currency": "USD",
   "exchange": "Chicago Options",
   "type": "INDEX",
-  "last": 2646.1592,
+  "last": 2646.1599,
   "prev_close": 2653.03,
-  "change": -6.8708,
+  "change": -6.8701,
   "change_pct": -0.26,
   "session_date": "2026-12-11",
   "as_of": "2026-12-11 16:30 ET",
@@ -408,12 +408,12 @@
    ],
    [
     "2026-12-11",
-    2646.1592
+    2646.1599
    ]
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/%5ERUT",
-  "fetched_at": "2026-12-11 22:58 CET"
+  "fetched_at": "2026-12-12 21:45 CET"
  },
  "^VIX": {
   "symbol": "^VIX",
@@ -525,7 +525,7 @@
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/%5EVIX",
-  "fetched_at": "2026-12-11 22:58 CET"
+  "fetched_at": "2026-12-12 21:45 CET"
  },
  "IWM": {
   "symbol": "IWM",
@@ -629,7 +629,7 @@
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/IWM",
-  "fetched_at": "2026-12-11 22:58 CET"
+  "fetched_at": "2026-12-12 21:45 CET"
  },
  "XBI": {
   "symbol": "XBI",
@@ -733,7 +733,7 @@
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/XBI",
-  "fetched_at": "2026-12-11 22:58 CET"
+  "fetched_at": "2026-12-12 21:45 CET"
  },
  "IBB": {
   "symbol": "IBB",
@@ -837,7 +837,7 @@
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/IBB",
-  "fetched_at": "2026-12-11 22:58 CET"
+  "fetched_at": "2026-12-12 21:45 CET"
  },
  "DNA": {
   "symbol": "DNA",
@@ -941,7 +941,7 @@
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/DNA",
-  "fetched_at": "2026-12-11 22:58 CET"
+  "fetched_at": "2026-12-12 21:45 CET"
  },
  "INFQ": {
   "symbol": "INFQ",
@@ -1045,7 +1045,7 @@
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/INFQ",
-  "fetched_at": "2026-12-11 22:58 CET"
+  "fetched_at": "2026-12-12 21:45 CET"
  },
  "ABSI": {
   "symbol": "ABSI",
@@ -1149,7 +1149,7 @@
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/ABSI",
-  "fetched_at": "2026-12-11 22:58 CET"
+  "fetched_at": "2026-12-12 21:45 CET"
  },
  "CDXS": {
   "symbol": "CDXS",
@@ -1253,7 +1253,7 @@
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/CDXS",
-  "fetched_at": "2026-12-11 22:58 CET"
+  "fetched_at": "2026-12-12 21:45 CET"
  },
  "SANA": {
   "symbol": "SANA",
@@ -1357,7 +1357,7 @@
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/SANA",
-  "fetched_at": "2026-12-11 22:58 CET"
+  "fetched_at": "2026-12-12 21:45 CET"
  },
  "RGTI": {
   "symbol": "RGTI",
@@ -1461,7 +1461,7 @@
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/RGTI",
-  "fetched_at": "2026-12-11 22:58 CET"
+  "fetched_at": "2026-12-12 21:45 CET"
  },
  "QBTS": {
   "symbol": "QBTS",
@@ -1565,7 +1565,7 @@
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/QBTS",
-  "fetched_at": "2026-12-11 22:58 CET"
+  "fetched_at": "2026-12-12 21:45 CET"
  },
  "QUBT": {
   "symbol": "QUBT",
@@ -1669,7 +1669,7 @@
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/QUBT",
-  "fetched_at": "2026-12-11 22:58 CET"
+  "fetched_at": "2026-12-12 21:45 CET"
  },
  "NVDA": {
   "symbol": "NVDA",
@@ -1773,7 +1773,7 @@
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/NVDA",
-  "fetched_at": "2026-12-11 22:58 CET"
+  "fetched_at": "2026-12-12 21:45 CET"
  },
  "IONQ": {
   "symbol": "IONQ",
@@ -1877,7 +1877,7 @@
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/IONQ",
-  "fetched_at": "2026-12-11 22:58 CET"
+  "fetched_at": "2026-12-12 21:45 CET"
  },
  "TWST": {
   "symbol": "TWST",
@@ -1981,7 +1981,7 @@
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/TWST",
-  "fetched_at": "2026-12-11 22:58 CET"
+  "fetched_at": "2026-12-12 21:45 CET"
  },
  "RXRX": {
   "symbol": "RXRX",
@@ -2085,7 +2085,7 @@
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/RXRX",
-  "fetched_at": "2026-12-11 22:58 CET"
+  "fetched_at": "2026-12-12 21:45 CET"
  },
  "ABCL": {
   "symbol": "ABCL",
@@ -2189,7 +2189,7 @@
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/ABCL",
-  "fetched_at": "2026-12-11 22:58 CET"
+  "fetched_at": "2026-12-12 21:45 CET"
  },
  "BEAM": {
   "symbol": "BEAM",
@@ -2293,7 +2293,7 @@
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/BEAM",
-  "fetched_at": "2026-12-11 22:58 CET"
+  "fetched_at": "2026-12-12 21:45 CET"
  },
  "NTLA": {
   "symbol": "NTLA",
@@ -2397,7 +2397,7 @@
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/NTLA",
-  "fetched_at": "2026-12-11 22:58 CET"
+  "fetched_at": "2026-12-12 21:45 CET"
  },
  "PACB": {
   "symbol": "PACB",
@@ -2501,7 +2501,7 @@
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/PACB",
-  "fetched_at": "2026-12-11 22:58 CET"
+  "fetched_at": "2026-12-12 21:45 CET"
  },
  "SDGR": {
   "symbol": "SDGR",
@@ -2605,7 +2605,7 @@
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/SDGR",
-  "fetched_at": "2026-12-11 22:58 CET"
+  "fetched_at": "2026-12-12 21:45 CET"
  },
  "RKLB": {
   "symbol": "RKLB",
@@ -2709,7 +2709,7 @@
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/RKLB",
-  "fetched_at": "2026-12-11 22:58 CET"
+  "fetched_at": "2026-12-12 21:45 CET"
  },
  "ASTS": {
   "symbol": "ASTS",
@@ -2813,7 +2813,7 @@
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/ASTS",
-  "fetched_at": "2026-12-11 22:58 CET"
+  "fetched_at": "2026-12-12 21:45 CET"
  },
  "LUNR": {
   "symbol": "LUNR",
@@ -2917,7 +2917,7 @@
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/LUNR",
-  "fetched_at": "2026-12-11 22:58 CET"
+  "fetched_at": "2026-12-12 21:45 CET"
  },
  "RDW": {
   "symbol": "RDW",
@@ -3021,7 +3021,7 @@
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/RDW",
-  "fetched_at": "2026-12-11 22:58 CET"
+  "fetched_at": "2026-12-12 21:45 CET"
  },
  "PL": {
   "symbol": "PL",
@@ -3125,7 +3125,7 @@
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/PL",
-  "fetched_at": "2026-12-11 22:58 CET"
+  "fetched_at": "2026-12-12 21:45 CET"
  },
  "BKSY": {
   "symbol": "BKSY",
@@ -3229,7 +3229,7 @@
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/BKSY",
-  "fetched_at": "2026-12-11 22:58 CET"
+  "fetched_at": "2026-12-12 21:45 CET"
  },
  "OKLO": {
   "symbol": "OKLO",
@@ -3333,7 +3333,7 @@
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/OKLO",
-  "fetched_at": "2026-12-11 22:58 CET"
+  "fetched_at": "2026-12-12 21:45 CET"
  },
  "SMR": {
   "symbol": "SMR",
@@ -3437,7 +3437,7 @@
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/SMR",
-  "fetched_at": "2026-12-11 22:58 CET"
+  "fetched_at": "2026-12-12 21:45 CET"
  },
  "NNE": {
   "symbol": "NNE",
@@ -3451,7 +3451,7 @@
   "change_pct": -1.28,
   "session_date": "2026-12-11",
   "as_of": "2026-12-11 16:00 ET",
-  "high52": 38.86,
+  "high52": 38.5,
   "low52": 6.85,
   "closes": [
    [
@@ -3541,7 +3541,7 @@
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/NNE",
-  "fetched_at": "2026-12-11 22:58 CET"
+  "fetched_at": "2026-12-12 21:45 CET"
  },
  "LEU": {
   "symbol": "LEU",
@@ -3645,7 +3645,7 @@
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/LEU",
-  "fetched_at": "2026-12-11 22:58 CET"
+  "fetched_at": "2026-12-12 21:45 CET"
  },
  "UUUU": {
   "symbol": "UUUU",
@@ -3749,7 +3749,7 @@
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/UUUU",
-  "fetched_at": "2026-12-11 22:58 CET"
+  "fetched_at": "2026-12-12 21:45 CET"
  },
  "RCAT": {
   "symbol": "RCAT",
@@ -3853,7 +3853,7 @@
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/RCAT",
-  "fetched_at": "2026-12-11 22:58 CET"
+  "fetched_at": "2026-12-12 21:45 CET"
  },
  "KTOS": {
   "symbol": "KTOS",
@@ -3957,7 +3957,7 @@
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/KTOS",
-  "fetched_at": "2026-12-11 22:58 CET"
+  "fetched_at": "2026-12-12 21:45 CET"
  },
  "AVAV": {
   "symbol": "AVAV",
@@ -4061,7 +4061,7 @@
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/AVAV",
-  "fetched_at": "2026-12-11 22:58 CET"
+  "fetched_at": "2026-12-12 21:45 CET"
  },
  "ONDS": {
   "symbol": "ONDS",
@@ -4165,7 +4165,7 @@
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/ONDS",
-  "fetched_at": "2026-12-11 22:58 CET"
+  "fetched_at": "2026-12-12 21:45 CET"
  },
  "SERV": {
   "symbol": "SERV",
@@ -4269,7 +4269,7 @@
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/SERV",
-  "fetched_at": "2026-12-11 22:58 CET"
+  "fetched_at": "2026-12-12 21:45 CET"
  },
  "CRSP": {
   "symbol": "CRSP",
@@ -4373,7 +4373,7 @@
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/CRSP",
-  "fetched_at": "2026-12-11 22:58 CET"
+  "fetched_at": "2026-12-12 21:45 CET"
  },
  "EDIT": {
   "symbol": "EDIT",
@@ -4477,7 +4477,7 @@
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/EDIT",
-  "fetched_at": "2026-12-11 22:58 CET"
+  "fetched_at": "2026-12-12 21:45 CET"
  },
  "PRME": {
   "symbol": "PRME",
@@ -4581,7 +4581,7 @@
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/PRME",
-  "fetched_at": "2026-12-11 22:58 CET"
+  "fetched_at": "2026-12-12 21:45 CET"
  },
  "DTIL": {
   "symbol": "DTIL",
@@ -4685,7 +4685,7 @@
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/DTIL",
-  "fetched_at": "2026-12-11 22:58 CET"
+  "fetched_at": "2026-12-12 21:45 CET"
  },
  "CRBU": {
   "symbol": "CRBU",
@@ -4693,10 +4693,10 @@
   "currency": "USD",
   "exchange": "NasdaqGS",
   "type": "EQUITY",
-  "last": 0.2945,
+  "last": 0.295,
   "prev_close": 0.311,
-  "change": -0.0165,
-  "change_pct": -5.31,
+  "change": -0.016,
+  "change_pct": -5.14,
   "session_date": "2026-12-11",
   "as_of": "2026-12-11 16:00 ET",
   "high52": 2.49,
@@ -4784,12 +4784,12 @@
    ],
    [
     "2026-12-11",
-    0.2945
+    0.295
    ]
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/CRBU",
-  "fetched_at": "2026-12-11 22:58 CET"
+  "fetched_at": "2026-12-12 21:45 CET"
  },
  "ALLO": {
   "symbol": "ALLO",
@@ -4797,10 +4797,10 @@
   "currency": "USD",
   "exchange": "NasdaqGS",
   "type": "EQUITY",
-  "last": 0.6536,
+  "last": 0.65,
   "prev_close": 0.67,
-  "change": -0.0164,
-  "change_pct": -2.45,
+  "change": -0.02,
+  "change_pct": -2.99,
   "session_date": "2026-12-11",
   "as_of": "2026-12-11 16:00 ET",
   "high52": 4.46,
@@ -4888,12 +4888,12 @@
    ],
    [
     "2026-12-11",
-    0.6536
+    0.65
    ]
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/ALLO",
-  "fetched_at": "2026-12-11 22:58 CET"
+  "fetched_at": "2026-12-12 21:45 CET"
  },
  "FATE": {
   "symbol": "FATE",
@@ -4901,10 +4901,10 @@
   "currency": "USD",
   "exchange": "NasdaqGM",
   "type": "EQUITY",
-  "last": 0.9496,
+  "last": 0.95,
   "prev_close": 0.99,
-  "change": -0.0404,
-  "change_pct": -4.08,
+  "change": -0.04,
+  "change_pct": -4.04,
   "session_date": "2026-12-11",
   "as_of": "2026-12-11 16:00 ET",
   "high52": 3.23,
@@ -4992,12 +4992,12 @@
    ],
    [
     "2026-12-11",
-    0.9496
+    0.95
    ]
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/FATE",
-  "fetched_at": "2026-12-11 22:58 CET"
+  "fetched_at": "2026-12-12 21:45 CET"
  },
  "CABA": {
   "symbol": "CABA",
@@ -5005,10 +5005,10 @@
   "currency": "USD",
   "exchange": "NasdaqGS",
   "type": "EQUITY",
-  "last": 0.9185,
+  "last": 0.919,
   "prev_close": 0.933,
-  "change": -0.0145,
-  "change_pct": -1.55,
+  "change": -0.014,
+  "change_pct": -1.5,
   "session_date": "2026-12-11",
   "as_of": "2026-12-11 16:00 ET",
   "high52": 4.23,
@@ -5096,12 +5096,12 @@
    ],
    [
     "2026-12-11",
-    0.9185
+    0.919
    ]
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/CABA",
-  "fetched_at": "2026-12-11 22:58 CET"
+  "fetched_at": "2026-12-12 21:45 CET"
  },
  "NKTX": {
   "symbol": "NKTX",
@@ -5205,7 +5205,7 @@
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/NKTX",
-  "fetched_at": "2026-12-11 22:58 CET"
+  "fetched_at": "2026-12-12 21:45 CET"
  },
  "TEM": {
   "symbol": "TEM",
@@ -5309,7 +5309,7 @@
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/TEM",
-  "fetched_at": "2026-12-11 22:58 CET"
+  "fetched_at": "2026-12-12 21:45 CET"
  },
  "TXG": {
   "symbol": "TXG",
@@ -5413,7 +5413,7 @@
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/TXG",
-  "fetched_at": "2026-12-11 22:58 CET"
+  "fetched_at": "2026-12-12 21:45 CET"
  },
  "GH": {
   "symbol": "GH",
@@ -5517,7 +5517,7 @@
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/GH",
-  "fetched_at": "2026-12-11 22:58 CET"
+  "fetched_at": "2026-12-12 21:45 CET"
  },
  "NTRA": {
   "symbol": "NTRA",
@@ -5621,7 +5621,7 @@
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/NTRA",
-  "fetched_at": "2026-12-11 22:58 CET"
+  "fetched_at": "2026-12-12 21:45 CET"
  },
  "SEER": {
   "symbol": "SEER",
@@ -5725,11 +5725,11 @@
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/SEER",
-  "fetched_at": "2026-12-11 22:58 CET"
+  "fetched_at": "2026-12-12 21:45 CET"
  },
  "LAB": {
   "symbol": "LAB",
-  "name": "Treeline Biosciences, Inc.",
+  "name": "Standard BioTools Inc.",
   "currency": "USD",
   "exchange": "NasdaqGS",
   "type": "EQUITY",
@@ -5765,7 +5765,7 @@
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/LAB",
-  "fetched_at": "2026-12-11 22:58 CET"
+  "fetched_at": "2026-12-12 21:45 CET"
  },
  "QSI": {
   "symbol": "QSI",
@@ -5773,10 +5773,10 @@
   "currency": "USD",
   "exchange": "NasdaqGM",
   "type": "EQUITY",
-  "last": 0.9921,
+  "last": 0.992,
   "prev_close": 0.97,
-  "change": 0.0221,
-  "change_pct": 2.28,
+  "change": 0.022,
+  "change_pct": 2.27,
   "session_date": "2026-12-11",
   "as_of": "2026-12-11 16:00 ET",
   "high52": 1.81,
@@ -5864,12 +5864,12 @@
    ],
    [
     "2026-12-11",
-    0.9921
+    0.992
    ]
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/QSI",
-  "fetched_at": "2026-12-11 22:58 CET"
+  "fetched_at": "2026-12-12 21:45 CET"
  },
  "CDNA": {
   "symbol": "CDNA",
@@ -5973,7 +5973,7 @@
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/CDNA",
-  "fetched_at": "2026-12-11 22:58 CET"
+  "fetched_at": "2026-12-12 21:45 CET"
  },
  "BNGO": {
   "symbol": "BNGO",
@@ -5981,10 +5981,10 @@
   "currency": "USD",
   "exchange": "NasdaqCM",
   "type": "EQUITY",
-  "last": 0.9858,
+  "last": 0.99,
   "prev_close": 0.94,
-  "change": 0.0458,
-  "change_pct": 4.87,
+  "change": 0.05,
+  "change_pct": 5.32,
   "session_date": "2026-12-11",
   "as_of": "2026-12-11 16:00 ET",
   "high52": 2.23,
@@ -6072,12 +6072,12 @@
    ],
    [
     "2026-12-11",
-    0.9858
+    0.99
    ]
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/BNGO",
-  "fetched_at": "2026-12-11 22:58 CET"
+  "fetched_at": "2026-12-12 21:45 CET"
  },
  "MXCT": {
   "symbol": "MXCT",
@@ -6181,7 +6181,7 @@
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/MXCT",
-  "fetched_at": "2026-12-11 22:58 CET"
+  "fetched_at": "2026-12-12 21:45 CET"
  },
  "ADPT": {
   "symbol": "ADPT",
@@ -6285,7 +6285,7 @@
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/ADPT",
-  "fetched_at": "2026-12-11 22:58 CET"
+  "fetched_at": "2026-12-12 21:45 CET"
  },
  "PRCT": {
   "symbol": "PRCT",
@@ -6299,7 +6299,7 @@
   "change_pct": 9.4,
   "session_date": "2026-12-11",
   "as_of": "2026-12-11 16:00 ET",
-  "high52": 37.12,
+  "high52": 36.9,
   "low52": 16.665,
   "closes": [
    [
@@ -6389,7 +6389,7 @@
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/PRCT",
-  "fetched_at": "2026-12-11 22:58 CET"
+  "fetched_at": "2026-12-12 21:45 CET"
  },
  "TMDX": {
   "symbol": "TMDX",
@@ -6493,7 +6493,7 @@
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/TMDX",
-  "fetched_at": "2026-12-11 22:58 CET"
+  "fetched_at": "2026-12-12 21:45 CET"
  },
  "LUNG": {
   "symbol": "LUNG",
@@ -6597,7 +6597,7 @@
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/LUNG",
-  "fetched_at": "2026-12-11 22:58 CET"
+  "fetched_at": "2026-12-12 21:45 CET"
  },
  "LASR": {
   "symbol": "LASR",
@@ -6701,7 +6701,7 @@
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/LASR",
-  "fetched_at": "2026-12-11 22:58 CET"
+  "fetched_at": "2026-12-12 21:45 CET"
  },
  "AEHR": {
   "symbol": "AEHR",
@@ -6805,7 +6805,7 @@
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/AEHR",
-  "fetched_at": "2026-12-11 22:58 CET"
+  "fetched_at": "2026-12-12 21:45 CET"
  },
  "NVTS": {
   "symbol": "NVTS",
@@ -6909,7 +6909,7 @@
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/NVTS",
-  "fetched_at": "2026-12-11 22:58 CET"
+  "fetched_at": "2026-12-12 21:45 CET"
  },
  "LWLG": {
   "symbol": "LWLG",
@@ -7013,7 +7013,7 @@
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/LWLG",
-  "fetched_at": "2026-12-11 22:58 CET"
+  "fetched_at": "2026-12-12 21:45 CET"
  },
  "AAOI": {
   "symbol": "AAOI",
@@ -7117,7 +7117,7 @@
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/AAOI",
-  "fetched_at": "2026-12-11 22:58 CET"
+  "fetched_at": "2026-12-12 21:45 CET"
  },
  "INDI": {
   "symbol": "INDI",
@@ -7221,7 +7221,7 @@
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/INDI",
-  "fetched_at": "2026-12-11 22:58 CET"
+  "fetched_at": "2026-12-12 21:45 CET"
  },
  "AXTI": {
   "symbol": "AXTI",
@@ -7325,7 +7325,7 @@
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/AXTI",
-  "fetched_at": "2026-12-11 22:58 CET"
+  "fetched_at": "2026-12-12 21:45 CET"
  },
  "QS": {
   "symbol": "QS",
@@ -7339,7 +7339,7 @@
   "change_pct": -0.73,
   "session_date": "2026-12-11",
   "as_of": "2026-12-11 16:00 ET",
-  "high52": 12.845,
+  "high52": 12.07,
   "low52": 2.62,
   "closes": [
    [
@@ -7429,7 +7429,7 @@
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/QS",
-  "fetched_at": "2026-12-11 22:58 CET"
+  "fetched_at": "2026-12-12 21:45 CET"
  },
  "ENVX": {
   "symbol": "ENVX",
@@ -7533,7 +7533,7 @@
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/ENVX",
-  "fetched_at": "2026-12-11 22:58 CET"
+  "fetched_at": "2026-12-12 21:45 CET"
  },
  "EOSE": {
   "symbol": "EOSE",
@@ -7637,7 +7637,7 @@
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/EOSE",
-  "fetched_at": "2026-12-11 22:58 CET"
+  "fetched_at": "2026-12-12 21:45 CET"
  },
  "SLDP": {
   "symbol": "SLDP",
@@ -7741,7 +7741,7 @@
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/SLDP",
-  "fetched_at": "2026-12-11 22:58 CET"
+  "fetched_at": "2026-12-12 21:45 CET"
  },
  "AMPX": {
   "symbol": "AMPX",
@@ -7845,7 +7845,7 @@
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/AMPX",
-  "fetched_at": "2026-12-11 22:58 CET"
+  "fetched_at": "2026-12-12 21:45 CET"
  },
  "FCEL": {
   "symbol": "FCEL",
@@ -7949,7 +7949,7 @@
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/FCEL",
-  "fetched_at": "2026-12-11 22:58 CET"
+  "fetched_at": "2026-12-12 21:45 CET"
  },
  "PLUG": {
   "symbol": "PLUG",
@@ -8053,7 +8053,7 @@
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/PLUG",
-  "fetched_at": "2026-12-11 22:58 CET"
+  "fetched_at": "2026-12-12 21:45 CET"
  },
  "SOUN": {
   "symbol": "SOUN",
@@ -8067,7 +8067,7 @@
   "change_pct": -1.89,
   "session_date": "2026-12-11",
   "as_of": "2026-12-11 16:00 ET",
-  "high52": 12.64,
+  "high52": 12.31,
   "low52": 2.38,
   "closes": [
    [
@@ -8157,7 +8157,7 @@
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/SOUN",
-  "fetched_at": "2026-12-11 22:58 CET"
+  "fetched_at": "2026-12-12 21:45 CET"
  },
  "BBAI": {
   "symbol": "BBAI",
@@ -8171,7 +8171,7 @@
   "change_pct": -1.16,
   "session_date": "2026-12-11",
   "as_of": "2026-12-11 16:00 ET",
-  "high52": 6.97,
+  "high52": 6.62,
   "low52": 1.43,
   "closes": [
    [
@@ -8261,7 +8261,7 @@
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/BBAI",
-  "fetched_at": "2026-12-11 22:58 CET"
+  "fetched_at": "2026-12-12 21:45 CET"
  },
  "APLD": {
   "symbol": "APLD",
@@ -8365,7 +8365,7 @@
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/APLD",
-  "fetched_at": "2026-12-11 22:58 CET"
+  "fetched_at": "2026-12-12 21:45 CET"
  },
  "CIFR": {
   "symbol": "CIFR",
@@ -8469,7 +8469,7 @@
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/CIFR",
-  "fetched_at": "2026-12-11 22:58 CET"
+  "fetched_at": "2026-12-12 21:45 CET"
  },
  "WULF": {
   "symbol": "WULF",
@@ -8573,6 +8573,6 @@
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/WULF",
-  "fetched_at": "2026-12-11 22:58 CET"
+  "fetched_at": "2026-12-12 21:45 CET"
  }
 }

@@ -6161,7 +6161,7 @@
  },
  "LAB": {
   "symbol": "LAB",
-  "name": "Treeline Biosciences, Inc.",
+  "name": "Standard BioTools Inc.",
   "currency": "USD",
   "exchange": "NasdaqGS",
   "type": "EQUITY",
@@ -6197,7 +6197,7 @@
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/LAB",
-  "fetched_at": "2026-12-11 22:58 CET"
+  "fetched_at": "2026-12-12 21:45 CET"
  },
  "QSI": {
   "symbol": "QSI",
