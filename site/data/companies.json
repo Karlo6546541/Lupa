@@ -1,6 +1,6 @@
 {
  "_note": "Written by scripts/update_companies.py from SEC EDGAR and ClinicalTrials.gov. Do not edit by hand.",
- "generated": "2026-12-16T01:14:32Z",
+ "generated": "2026-12-16T16:00:41Z",
  "companies": {
   "DNA": {
    "ticker": "DNA",
@@ -1736,6 +1736,36 @@
    ],
    "insider": [
     {
+     "id": "0001193125-26-498120:F",
+     "date": "2026-12-11",
+     "filed": "2026-12-15",
+     "owner": "de Masi Niccolo",
+     "role": "President and CEO",
+     "code": "F",
+     "kind": "other",
+     "shares": 16448,
+     "price": 29.06,
+     "value": 477979,
+     "after": 1106978,
+     "planned": false,
+     "url": "https://www.sec.gov/Archives/edgar/data/1824920/000119312526498120/xslF345X06/ownership.xml"
+    },
+    {
+     "id": "0001193125-26-498118:F",
+     "date": "2026-12-11",
+     "filed": "2026-12-15",
+     "owner": "Dacier Paul T",
+     "role": "CAO, CLO and Secretary",
+     "code": "F",
+     "kind": "other",
+     "shares": 4548,
+     "price": 29.06,
+     "value": 132165,
+     "after": 95453,
+     "planned": false,
+     "url": "https://www.sec.gov/Archives/edgar/data/1824920/000119312526498118/xslF345X06/ownership.xml"
+    },
+    {
      "id": "0001193125-26-495029:S",
      "date": "2026-12-10",
      "filed": "2026-12-11",
@@ -3004,6 +3034,17 @@
    "edgar_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001907982&type=&dateb=&owner=include&count=40",
    "filings": [
     {
+     "id": "0001907982-26-000196",
+     "form": "8-K",
+     "date": "2026-12-16",
+     "period": "2026-12-16",
+     "items": [
+      "7.01",
+      "9.01"
+     ],
+     "url": "https://www.sec.gov/Archives/edgar/data/1907982/000190798226000196/qbts-20261216.htm"
+    },
+    {
      "id": "0001907982-26-000194",
      "form": "8-K",
      "date": "2026-12-08",
@@ -3266,17 +3307,6 @@
       "9.01"
      ],
      "url": "https://www.sec.gov/Archives/edgar/data/1907982/000190798226000099/qbts-20260714.htm"
-    },
-    {
-     "id": "0001907982-26-000097",
-     "form": "8-K",
-     "date": "2026-07-07",
-     "period": "2026-07-07",
-     "items": [
-      "7.01",
-      "9.01"
-     ],
-     "url": "https://www.sec.gov/Archives/edgar/data/1907982/000190798226000097/qbts-20260707.htm"
     }
    ],
    "insider": [
@@ -4135,6 +4165,21 @@
     }
    ],
    "insider": [
+    {
+     "id": "0001672688-26-000158:M",
+     "date": "2026-12-11",
+     "filed": "2026-12-15",
+     "owner": "Sirosh Joseph",
+     "role": "Director",
+     "code": "M",
+     "kind": "other",
+     "shares": 203912,
+     "price": 3.959,
+     "value": 807283,
+     "after": 237332,
+     "planned": false,
+     "url": "https://www.sec.gov/Archives/edgar/data/1672688/000167268826000158/xslF345X06/wk-form4_1797384150.xml"
+    },
     {
      "id": "0001672688-26-000146:F",
      "date": "2026-10-29",
@@ -11449,7 +11494,7 @@
      "date": "2026-08-13",
      "period": null,
      "items": [],
-     "url": "https://www.sec.gov/Archives/edgar/data/1819994/000175392626001459/g085845_424b5.htm"
+     "url": "https://www.sec.gov/Archives/edgar/data/1819994/000175392626001459/g085845_ex107.htm"
     },
     {
      "id": "0001753926-26-001454",
@@ -11530,7 +11575,7 @@
      "date": "2026-05-20",
      "period": null,
      "items": [],
-     "url": "https://www.sec.gov/Archives/edgar/data/1819994/000181999426000044/rocketlabcorporation-424b5.htm"
+     "url": "https://www.sec.gov/Archives/edgar/data/1819994/000181999426000044/EXFILINGFEES.htm"
     },
     {
      "id": "0001753926-26-000799",
@@ -11611,7 +11656,7 @@
      "date": "2026-03-17",
      "period": null,
      "items": [],
-     "url": "https://www.sec.gov/Archives/edgar/data/1819994/000162828026018770/rocketlabcorporation-424b5.htm"
+     "url": "https://www.sec.gov/Archives/edgar/data/1819994/000162828026018770/rklbexfilingfees.htm"
     },
     {
      "id": "0001819994-26-000016",
@@ -28243,7 +28288,7 @@
      "status": "RECRUITING",
      "phase": "Phase 1/Phase 2",
      "primary_completion": "2029-11",
-     "updated": "2026-10-21",
+     "updated": "2026-12-16",
      "url": "https://clinicaltrials.gov/study/NCT07429240"
     },
     {
@@ -33033,6 +33078,21 @@
    ],
    "insider": [
     {
+     "id": "0001786240-26-000009:S",
+     "date": "2026-12-14",
+     "filed": "2026-12-15",
+     "owner": "Chapman Rowan E",
+     "role": "Director",
+     "code": "S",
+     "kind": "sell",
+     "shares": 345,
+     "price": 289.1,
+     "value": 99740,
+     "after": 4386,
+     "planned": false,
+     "url": "https://www.sec.gov/Archives/edgar/data/1604821/000178624026000009/xslF345X06/form4-12152026_081202.xml"
+    },
+    {
      "id": "0002010019-26-000039:A",
      "date": "2026-11-27",
      "filed": "2026-12-01",
@@ -33631,21 +33691,6 @@
      "after": 197257,
      "planned": true,
      "url": "https://www.sec.gov/Archives/edgar/data/1604821/000201013526000020/xslF345X06/form4-08282026_090801.xml"
-    },
-    {
-     "id": "0001646649-26-000030:S",
-     "date": "2026-08-10",
-     "filed": "2026-08-14",
-     "owner": "Sheena Jonathan",
-     "role": "Director",
-     "code": "S",
-     "kind": "sell",
-     "shares": 6000,
-     "price": 325.3237,
-     "value": 1951942,
-     "after": 230464,
-     "planned": true,
-     "url": "https://www.sec.gov/Archives/edgar/data/1604821/000164664926000030/xslF345X06/form4-08142026_090801.xml"
     },
     {
      "id": "0002010135-26-000020:A",
@@ -45870,6 +45915,36 @@
    ],
    "insider": [
     {
+     "id": "0001437749-26-039954:S",
+     "date": "2026-12-15",
+     "filed": "2026-12-15",
+     "owner": "Chen Jesse",
+     "role": "Director",
+     "code": "S",
+     "kind": "sell",
+     "shares": 3500,
+     "price": 32.8229,
+     "value": 114880,
+     "after": 46775,
+     "planned": false,
+     "url": "https://www.sec.gov/Archives/edgar/data/1051627/000143774926039954/xslF345X06/rdgdoc.xml"
+    },
+    {
+     "id": "0001437749-26-039959:G",
+     "date": "2026-12-11",
+     "filed": "2026-12-15",
+     "owner": "Young Morris S",
+     "role": "CEO",
+     "code": "G",
+     "kind": "other",
+     "shares": 1569704,
+     "price": null,
+     "value": null,
+     "after": 523234,
+     "planned": false,
+     "url": "https://www.sec.gov/Archives/edgar/data/1051627/000143774926039959/xslF345X06/rdgdoc.xml"
+    },
+    {
      "id": "0001437749-26-037777:M",
      "date": "2026-11-17",
      "filed": "2026-11-19",
@@ -46200,6 +46275,21 @@
      "url": "https://www.sec.gov/Archives/edgar/data/1051627/000143774926007896/xslF345X05/rdgdoc.xml"
     },
     {
+     "id": "0001437749-26-039958:S",
+     "date": "2026-03-10",
+     "filed": "2026-12-15",
+     "owner": "Young Morris S",
+     "role": "CEO",
+     "code": "S",
+     "kind": "sell",
+     "shares": 227429,
+     "price": 35.376,
+     "value": 8045525,
+     "after": 0,
+     "planned": false,
+     "url": "https://www.sec.gov/Archives/edgar/data/1051627/000143774926039958/xslF345X06/rdgdoc.xml"
+    },
+    {
      "id": "0001437749-26-007899:S",
      "date": "2026-03-10",
      "filed": "2026-03-12",
@@ -46288,6 +46378,21 @@
      "after": 167064,
      "planned": false,
      "url": "https://www.sec.gov/Archives/edgar/data/1051627/000143774926007097/xslF345X05/rdgdoc.xml"
+    },
+    {
+     "id": "0001437749-26-039958:G",
+     "date": "2026-03-03",
+     "filed": "2026-12-15",
+     "owner": "Young Morris S",
+     "role": "CEO",
+     "code": "G",
+     "kind": "other",
+     "shares": 14580,
+     "price": null,
+     "value": null,
+     "after": 945,
+     "planned": false,
+     "url": "https://www.sec.gov/Archives/edgar/data/1051627/000143774926039958/xslF345X06/rdgdoc.xml"
     },
     {
      "id": "0001437749-26-007604:G",
@@ -50927,7 +51032,7 @@
      "date": "2026-07-08",
      "period": null,
      "items": [],
-     "url": "https://www.sec.gov/Archives/edgar/data/886128/000110465926081853/tm2616970-3_424b5.htm"
+     "url": "https://www.sec.gov/Archives/edgar/data/886128/000110465926081853/tm2616970d3_ex-filingfees.htm"
     },
     {
      "id": "0001104659-26-081277",
