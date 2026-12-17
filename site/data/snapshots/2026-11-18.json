@@ -6175,10 +6175,6 @@
   "low52": 13.65,
   "closes": [
    [
-    "2026-11-16",
-    21.735
-   ],
-   [
     "2026-11-17",
     18.879
    ],
@@ -6189,7 +6185,7 @@
   ],
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/LAB",
-  "fetched_at": "2026-12-16 16:59 CET"
+  "fetched_at": "2026-12-17 12:41 CET"
  },
  "QSI": {
   "symbol": "QSI",
